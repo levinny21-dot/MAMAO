@@ -1,0 +1,13 @@
+name = "Mystical Extended Tier"
+filename = "MysticalExtendedTier-1.2.1.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b45a9995ae463068bf1dbb2f0305f51dd4bbe0bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9543622
+project-id = 1232977

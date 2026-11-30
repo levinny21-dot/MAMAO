@@ -1,0 +1,13 @@
+name = "Bigger Reactors Revived"
+filename = "Bigger Reactors Revived-1.21.1-1.0.2-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "99764d7217a986994f5b333ed83307ea9594b41a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8874872
+project-id = 1689263

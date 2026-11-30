@@ -1,0 +1,13 @@
+name = "Carry On Extend"
+filename = "carryonextend-neoforge-1.5.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dbca6e362e2a358d0e14e844e65894042c40cfdd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9448828
+project-id = 1245887

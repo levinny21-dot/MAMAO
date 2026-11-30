@@ -1,0 +1,13 @@
+name = "Better Search"
+filename = "bettersearch-neoforge-1.21.1-1.6.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9fca31cfb41c132bca975f62ccea9135bce4834d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9605040
+project-id = 1640741

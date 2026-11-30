@@ -1,0 +1,13 @@
+name = "GeOre: Additions"
+filename = "geore_additions-4.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "20772e9594e6a5208521293f39840c5d172132b4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7794628
+project-id = 1297257
