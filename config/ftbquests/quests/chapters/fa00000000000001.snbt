@@ -1,0 +1,29 @@
+{
+ default_hide_dependency_lines: false
+ default_quest_shape: "circle"
+ filename: "fa00000000000001"
+ group: "71E988C2D8F7E2AC"
+ icon: { id: "mob_grinding_utils:saw" }
+ id: "FA00000000000001"
+ images: [ ]
+ order_index: 25
+ quest_links: [ ]
+ quests: [
+  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "FA00000000000010" optional: false tasks: [{ id: "FA00000000000110" type: "item" item: { id: "mob_grinding_utils:fan" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
+  { can_repeat: false dependencies: ["FA00000000000010"] dependency_requirement: "all_completed" id: "FA00000000000011" optional: false tasks: [{ id: "FA00000000000111" type: "item" item: { id: "mob_grinding_utils:saw" count: 1 } consume_items: false }] x: 4.0d y: 0.0d }
+  { can_repeat: false dependencies: ["FA00000000000011"] dependency_requirement: "all_completed" id: "FA00000000000012" optional: false tasks: [{ id: "FA00000000000112" type: "item" item: { id: "mob_grinding_utils:absorption_hopper" count: 1 } consume_items: false }] x: 8.0d y: 0.0d }
+  { can_repeat: false dependencies: ["FA00000000000012"] dependency_requirement: "all_completed" id: "FA00000000000013" optional: false tasks: [
+    { id: "FA00000000000113" type: "item" item: { id: "mob_grinding_utils:xp_tap" count: 1 } consume_items: false }
+    { id: "FA00000000000114" type: "item" item: { id: "mob_grinding_utils:fluid_xp_bucket" count: 1 } consume_items: false }
+  ] x: 12.0d y: 0.0d }
+  { can_repeat: false dependencies: ["FA00000000000013"] dependency_requirement: "all_completed" id: "FA00000000000014" optional: false tasks: [
+    { id: "FA00000000000115" type: "item" item: { id: "mob_grinding_utils:xpsolidifier" count: 1 } consume_items: false }
+    { id: "FA00000000000116" type: "item" item: { id: "mob_grinding_utils:solid_xp_mould_blank" count: 1 } consume_items: false }
+  ] x: 16.0d y: 0.0d }
+  { can_repeat: false dependencies: ["FA00000000000014"] dependency_requirement: "all_completed" id: "FA00000000000015" optional: false tasks: [
+    { id: "FA00000000000117" type: "item" item: { id: "mob_grinding_utils:mob_swab" count: 1 } consume_items: false }
+    { id: "FA00000000000118" type: "item" item: { id: "mob_grinding_utils:gm_chicken_feed" count: 1 } consume_items: false }
+  ] x: 20.0d y: 0.0d }
+  { can_repeat: false dependencies: ["FA00000000000015"] dependency_requirement: "all_completed" id: "FA00000000000016" optional: false tasks: [{ id: "FA00000000000119" type: "item" item: { id: "mob_grinding_utils:entity_spawner" count: 1 } consume_items: false }] x: 24.0d y: 0.0d }
+ ]
+}
