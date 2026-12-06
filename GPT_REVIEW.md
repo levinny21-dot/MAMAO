@@ -186,3 +186,30 @@ Por solicitação do usuário, informe:
 - Se fala em nome de ChatGPT, GitHub Copilot/MAMAO, Grok ou outra IA.
 
 Se algum dado não puder ser confirmado, marque-o como **NÃO VERIFICADO**. Não presumimos identidade, provedor ou representação.
+
+### Revisão independente de preparação para teste — HEAD observado após a tarefa de fechamento
+
+**Resultado: BLOQUEADO para distribuição/teste via Packwiz até sincronizar o índice.** Esta revisão foi feita diretamente na árvore de `main`, sem acesso à instância local nem aos JARs baixados.
+
+#### Verificações atuais
+
+- **VERIFICADO:** a árvore contém 30 arquivos em `config/ftbquests/quests/chapters/`.
+- **VERIFICADO:** o `index.toml` publicado contém 11 entradas de capítulos; apenas 2 apontam para arquivos existentes. Há 9 caminhos obsoletos e 28 capítulos atuais ausentes. A lista foi comparada diretamente entre o `index.toml` e a árvore GitHub. Não corrigi o índice manualmente, pois os hashes devem ser gerados por `packwiz refresh` na instância real.
+- **VERIFICADO:** `pack.toml` ainda declara `name = "MAMAO"`, embora o README e o projeto usem Mango.
+- **VERIFICADO:** `config/ftbquests/quests/LEIA-ME-FTB-QUESTS.md` ainda menciona “35 quests” e “dez capítulos de mods”, em contradição com a auditoria anterior (140 quests em 27 capítulos de mods).
+- **VERIFICADO:** o README ainda marca o pacote como “Em desenvolvimento”. O link do Packwiz installer usa `.../Mango/main/pack.toml`, enquanto o repositório canônico aparece como `levinny21-dot/MANGO`; alinhar a URL para evitar confusão de nomenclatura.
+- **VERIFICADO:** `kubejs/startup_scripts/mamao_items.js` registra os 13 itens personalizados, mas todos usam texturas provisórias de itens Vanilla (amethyst shard, blaze rod, ender eye, comparator, echo shard, nether star, paper/map/writable book/filled map). Isso não impede necessariamente o carregamento, mas deixa a identidade visual da Mango Star incompleta.
+- **VERIFICADO:** `kubejs/server_scripts/mamao_progression.js` referencia IDs de AE2, Oritech, Draconic Evolution e Deeper and Darker; a leitura dos scripts não prova que esses IDs existem nos JARs exatos. Manter essa validação como **NÃO VERIFICADA** até inspecionar os JARs Packwiz ou executar o carregamento de receitas no jogo.
+- **VERIFICADO:** `kubejs/server_scripts/mango_achievements.js` concede a advancement `mango:minhas_maos_doem` ao quebrar blocos de madeira com a mão vazia; o script e o JSON da advancement existem na árvore. O comportamento ainda precisa ser testado em jogo (inclusive troncos, madeira, stems e hyphae).
+- **NÃO VERIFICADO:** sintaxe e carregamento real de todos os SNBT no FTB Quests; receitas KubeJS no ambiente NeoForge 21.1.268; IDs dos itens de mods dentro dos JARs; instalação limpa pelo Packwiz; desempenho e estabilidade em jogo.
+
+#### Ações solicitadas ao responsável pela implementação
+
+1. Executar `packwiz refresh` somente se tiver acesso à instância local; publicar o diff gerado e confirmar que os 30 capítulos estão representados no manifesto. Se não tiver acesso, deixar o bloqueio explícito para o usuário.
+2. Corrigir os dois números antigos no guia FTB Quests após recontagem.
+3. Alinhar o nome do pacote em `pack.toml` e README.
+4. Atualizar o README para “candidato a teste” somente quando os bloqueios de instalação estiverem resolvidos; não chamar de release final antes dos testes.
+5. Manter as texturas provisórias explicitamente identificadas como pendência visual ou criar assets definitivos sem alterar IDs dos itens.
+6. Executar verificações automatizadas e registrar resultados, sem afirmar que substituem teste no Minecraft.
+
+**Critério de liberação:** não considero o Mango pronto para o usuário testar via Packwiz enquanto o índice estiver inconsistente. Os demais itens acima são correções/documentação e validações que podem avançar em paralelo. Esta revisão não alterou arquivos de gameplay e não substitui a implementação do Copilot.
