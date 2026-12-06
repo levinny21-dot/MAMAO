@@ -1,38 +1,36 @@
-# FTB Quests pronto — TECH MODPACK (PT-BR)
+# FTB Quests — Mango
 
-Este pacote agora inclui arquivos reais do FTB Quests em SNBT para Minecraft 1.21.1.
+Arquivos de missões do Mango para Minecraft 1.21.1 / NeoForge.
 
-## Instalação
+## Instalação e atualização
 1. Feche o jogo.
-2. Copie a pasta `config/ftbquests/quests` deste pacote para a pasta `config/` da sua instância.
-3. Se já existir `config/ftbquests/quests`, faça backup e mescle com cuidado; não sobrescreva quests existentes sem backup.
-4. Inicie o jogo e execute `/ftbquests reload` (ou reinicie o mundo).
-5. Abra o livro do FTB Quests.
+2. Atualize a instância pelo Packwiz.
+3. Se estiver testando manualmente, copie a pasta `config/ftbquests/quests` para a instância.
+4. Abra o mundo e use `/ftbquests reload` ou reinicie o jogo.
 
-## O que já está criado
-- 2 grupos de capítulos.
-- 9 capítulos: Comece por Aqui, Sistemas Industriais, Energia e Reatores, Armazenamento e Redes, Produção de Recursos, Exploração e Espaço, Projetos de Megabase, Automação Universal e Projeto: Tech Star.
-- 42 missões no total.
-- 6 missões que entregam os 6 projetos físicos do KubeJS.
-- Missão final que detecta `kubejs:tech_star` no inventário sem consumir o item.
+## Organização atual
+- **Minecraft: Do Zero à Elytra**: trilha principal do primeiro tronco até a Elytra.
+- **Chefes de Minecraft**: desafios opcionais contra chefes vanilla.
+- **Deeper and Darker**: chefes próprios do mod.
+- **Oritech**: progressão industrial em cadeia.
+- **Applied Energistics 2**: rede ME e automação.
+- **Draconic Evolution**: desafio do Draconic Guardian.
+- **Projeto final**: componentes personalizados do KubeJS, ainda em revisão para virar a Mango Star.
 
-## Importante sobre a liberdade do modpack
-- A progressão global está em modo `flexible`.
-- Todos os capítulos-guia ficam abertos desde o começo.
-- Nenhuma receita, máquina, dimensão ou mod existente é bloqueado.
-- Somente as seis receitas especiais do KubeJS exigem os projetos físicos.
-- A única cadeia de dependências é a do projeto opcional da Tech Star.
+As missões secretas e de exploração ficam como opcionais e não travam a trilha principal.
 
-## Sobre a Automação Universal e o JEI
-O capítulo inicial contém uma checklist de auditoria. As tarefas são checkmarks manuais; FTB Quests não comprova sozinho que uma máquina está automatizada. Para gerar uma lista por item a partir do JEI real, precisamos de uma exportação dos IDs de itens/receitas da sua instância em funcionamento. Este pacote não inventa IDs dos mods.
+## Conquistas especiais implementadas
+- **A Idade da Pedra**: recompensa de 8 pães e 6 níveis de experiência ao obter uma picareta de pedra.
+- **Por que você fez isso?**: exige as cinco ferramentas de madeira.
+- **Santa Enxada!!!**: exige uma enxada de Netherite.
+- **Visita ao Bafomé**: detecta a entrada no Nether.
+- **Minhas mãos doem**: advancement personalizada concedida ao quebrar troncos/madeiras naturais com a mão vazia.
 
-## Como recuperar projetos perdidos
-As cinco missões de componentes e as duas missões de projeto final podem ser repetidas (`can_repeat: true`), permitindo recuperar os projetos por meio do próprio livro. A missão de entrega da Tech Star não é repetível.
-
-## IDs importantes
-- Auditoria Universal: `201DC6C0DB652E80`
-- Projeto da Tech Star: `7B94EBACD404E256`
-- Entrega da Tech Star: `570222AE85F3EA42`
+## Observações técnicas
+- A conquista de mãos vazias usa um evento server-side do KubeJS e uma advancement própria em `kubejs/data/mango/advancement`.
+- As missões de item não consomem os itens.
+- Nenhuma receita, máquina ou dimensão é bloqueada pelas quests.
+- A Mango Star ainda não foi configurada para exigir a conclusão de todos os capítulos dos mods; isso só será feito depois que os capítulos de conteúdo estiverem completos e validados.
 
 ## Tradução
-Edite somente `config/ftbquests/quests/lang/pt_br.snbt` para alterar títulos e descrições. Não altere os IDs hexadecimais nos nomes das chaves.
+Os títulos e descrições do FTB Quests ficam em `config/ftbquests/quests/lang/pt_br.snbt`.

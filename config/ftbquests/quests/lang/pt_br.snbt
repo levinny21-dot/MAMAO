@@ -36,8 +36,6 @@
  task.V100000000000117.title: "Tenha 10 obsidianas."
  task.V100000000000118.title: "Tenha um isqueiro."
  task.V100000000000119.title: "Tenha uma vara de blaze."
- task.V10000000000011A.title: "Tenha uma pérola do Ender."
- task.V10000000000011B.title: "Tenha um Olho do Ender."
  task.V10000000000011C.title: "Tenha uma Elytra."
 
  quest.E100000000000010.title: "Liga Infundida"
@@ -135,5 +133,15 @@
  quest.V100000000000031.title: "Minhas mãos doem"
  quest.V100000000000031.quest_desc: ["Quebrar madeira com as próprias mãos não é exatamente confortável. Quebre qualquer tronco ou madeira natural sem segurar ferramenta."]
  task.V100000000000131.title: "Quebre um bloco de madeira com a mão vazia."
+
+ quest.V100000000000028.title: "Onde o Fim Começa"
+ quest.V100000000000028.quest_desc: ["Encontre uma Fortaleza. O portal para a dimensão do End está escondido em algum lugar de suas ruínas."]
+ task.V10000000000012C.title: "Encontre uma Fortaleza."
+ quest.V100000000000032.title: "O Dragão do Fim"
+ quest.V100000000000032.quest_desc: ["Atravesse o portal e derrote o Ender Dragon. Só então as cidades distantes estarão ao seu alcance."]
+ task.V100000000000132.title: "Derrote o Ender Dragon."
+ quest.V100000000000033.title: "Caçadores de Shulker"
+ quest.V100000000000033.quest_desc: ["Explore uma Cidade do End e consiga duas carapaças de Shulker. Elas serão úteis para guardar seus tesouros."]
+ task.V100000000000133.title: "Tenha duas carapaças de Shulker."
 
 }
