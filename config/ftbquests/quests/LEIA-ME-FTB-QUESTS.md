@@ -1,36 +1,41 @@
 # FTB Quests — Mango
 
-Arquivos de missões do Mango para Minecraft 1.21.1 / NeoForge.
+Missões em PT-BR para Minecraft 1.21.1 / NeoForge.
 
-## Instalação e atualização
+## Atualizar
 1. Feche o jogo.
 2. Atualize a instância pelo Packwiz.
-3. Se estiver testando manualmente, copie a pasta `config/ftbquests/quests` para a instância.
-4. Abra o mundo e use `/ftbquests reload` ou reinicie o jogo.
+3. Para testes manuais, copie `config/ftbquests/quests` para a instância.
+4. Abra o mundo e execute `/ftbquests reload` ou reinicie o jogo.
 
-## Organização atual
-- **Minecraft: Do Zero à Elytra**: trilha principal do primeiro tronco até a Elytra.
-- **Chefes de Minecraft**: desafios opcionais contra chefes vanilla.
-- **Deeper and Darker**: chefes próprios do mod.
-- **Oritech**: progressão industrial em cadeia.
-- **Applied Energistics 2**: rede ME e automação.
-- **Draconic Evolution**: desafio do Draconic Guardian.
-- **Projeto final**: componentes personalizados do KubeJS, ainda em revisão para virar a Mango Star.
+## Estrutura
+A jornada começa com o capítulo **Minecraft: Do Zero à Elytra**. Ao concluir a Elytra, os capítulos dos mods ficam disponíveis. Cada mod tem sua própria progressão interna e pode ser feito em qualquer ordem.
 
-As missões secretas e de exploração ficam como opcionais e não travam a trilha principal.
+Capítulos atualmente reconstruídos:
+- Minecraft: Do Zero à Elytra
+- Chefes de Minecraft
+- Oritech
+- Applied Energistics 2
+- Deeper and Darker
+- Draconic Evolution
+- Actually Additions
+- Powah!
+- Industrial Foregoing
+- Ad Astra
+- Projeto final personalizado (em revisão para Mango Star)
 
-## Conquistas especiais implementadas
-- **A Idade da Pedra**: recompensa de 8 pães e 6 níveis de experiência ao obter uma picareta de pedra.
-- **Por que você fez isso?**: exige as cinco ferramentas de madeira.
+## Conquistas e segredos
+- **A Idade da Pedra**: picareta de pedra; recompensa de 8 pães e 6 pontos de XP.
+- **Por que você fez isso?**: exige espada, picareta, machado, pá e enxada de madeira.
 - **Santa Enxada!!!**: exige uma enxada de Netherite.
-- **Visita ao Bafomé**: detecta a entrada no Nether.
-- **Minhas mãos doem**: advancement personalizada concedida ao quebrar troncos/madeiras naturais com a mão vazia.
+- **Visita ao Bafomé**: entrar no Nether.
+- **Minhas mãos doem**: quebrar madeira natural com a mão vazia; concedida por uma advancement personalizada via KubeJS.
 
-## Observações técnicas
-- A conquista de mãos vazias usa um evento server-side do KubeJS e uma advancement própria em `kubejs/data/mango/advancement`.
-- As missões de item não consomem os itens.
-- Nenhuma receita, máquina ou dimensão é bloqueada pelas quests.
-- A Mango Star ainda não foi configurada para exigir a conclusão de todos os capítulos dos mods; isso só será feito depois que os capítulos de conteúdo estiverem completos e validados.
+## Regras
+- As quests orientam a progressão; não bloqueiam receitas, máquinas, mods ou dimensões.
+- Os itens das tarefas não são consumidos.
+- Capítulos dos mods só são liberados após a conclusão da jornada Vanilla.
+- A Mango Star ainda não exige todos os capítulos dos mods; essa condição será adicionada quando a reconstrução de todos os capítulos estiver concluída e conferida.
 
 ## Tradução
-Os títulos e descrições do FTB Quests ficam em `config/ftbquests/quests/lang/pt_br.snbt`.
+Edite `config/ftbquests/quests/lang/pt_br.snbt`. Preserve os IDs das chaves.

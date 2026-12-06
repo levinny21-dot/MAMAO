@@ -10,7 +10,7 @@
  quest.V100000000000012.title: "Ferramenta de Madeira"
  quest.V100000000000012.quest_desc: ["Faça sua primeira picareta. A idade da pedra está logo ali."]
  quest.V100000000000013.title: "A Idade da Pedra"
- quest.V100000000000013.quest_desc: ["Consiga uma picareta de pedra. Recompensa: 8 pães e 6 níveis de experiência."]
+ quest.V100000000000013.quest_desc: ["Consiga uma picareta de pedra. Recompensa: 8 pães e 6 pontos de experiência."]
  quest.V100000000000014.title: "Ferro à Vista"
  quest.V100000000000014.quest_desc: ["Obtenha ferro para começar a fabricar equipamentos mais resistentes."]
  quest.V100000000000015.title: "Defesa Básica"
@@ -70,13 +70,10 @@
  chapter.E400000000000001.title: "Chefes de Minecraft"
  chapter.E500000000000001.title: "Deeper and Darker"
  chapter.E600000000000001.title: "Draconic Evolution"
- quest.V100000000000020.title: "A Idade da Pedra"
- quest.V100000000000020.quest_desc: ["A primeira picareta de pedra merece uma recompensa. Receba 8 pães e 6 pontos de experiência."]
  quest.V100000000000021.title: "Por que você fez isso?"
  quest.V100000000000021.quest_desc: ["Você realmente fabricou as cinco ferramentas de madeira? Todas elas? Essa missão secreta é só para quem não tem medo de desperdiçar madeira."]
  quest.V100000000000022.title: "Santa Enxada!!!"
  quest.V100000000000022.quest_desc: ["Uma enxada de Netherite. Não há explicação lógica. Só respeito."]
- task.V100000000000120.title: "Tenha uma picareta de pedra."
  task.V100000000000121.title: "Tenha uma espada de madeira."
  task.V100000000000122.title: "Tenha uma picareta de madeira."
  task.V100000000000123.title: "Tenha um machado de madeira."
@@ -180,5 +177,16 @@
  task.E900000000000111.title: "Tenha uma Latex Processing Unit."
  task.E900000000000112.title: "Tenha uma Dissolution Chamber."
  task.E900000000000113.title: "Tenha um Mob Crusher."
+
+ chapter.EA00000000000001.title: "Ad Astra"
+ quest.EA00000000000010.title: "Controle da Missão"
+ quest.EA00000000000010.quest_desc: ["Construa a NASA Workbench. É nela que sua jornada espacial começa."]
+ quest.EA00000000000011.title: "Um Pequeno Passo"
+ quest.EA00000000000011.quest_desc: ["Monte um foguete de nível 1. Confira o combustível, o traje e os suprimentos antes da decolagem."]
+ quest.EA00000000000012.title: "A Lua Está Logo Ali"
+ quest.EA00000000000012.quest_desc: ["Pouse na Lua e sobreviva ao seu primeiro mundo extraterrestre."]
+ task.EA00000000000110.title: "Tenha uma NASA Workbench."
+ task.EA00000000000111.title: "Tenha um foguete de nível 1."
+ task.EA00000000000112.title: "Visite a dimensão lunar."
 
 }
