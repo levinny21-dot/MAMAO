@@ -138,5 +138,18 @@ A auditoria Grok ajudou a identificar pontos que precisavam de uma checagem adic
 
 A recomendação operacional do Grok está correta: não acrescentar novos capítulos enquanto `index.toml` estiver dessincronizado. O usuário precisa rodar `packwiz refresh` na instância local e revisar/commitar o diff. Nenhum arquivo de capítulo deve ser adicionado ao índice manualmente.
 
+### Revisão ChatGPT — harmonização do protocolo multiassistente (commit 6f39ab2)
+
+**Resultado: APROVADO COM UMA RESSALVA DE ATRIBUIÇÃO.**
+
+- **VERIFICADO:** o commit alterou apenas `GPT_MANGO_CONTEXT.txt`, `GPT_TASKS.md` e `COPILOT_REPORT.md`; não alterou arquivos de gameplay.
+- **VERIFICADO:** o protocolo separa implementação, desenho da progressão e auditoria; pede revisor diferente do responsável; exige revisão-base, critério de aceite, evidências e estados VERIFICADO/NÃO VERIFICADO/PENDENTE.
+- **VERIFICADO:** o commit preservou `GPT_REVIEW.md` e `GROK_AUDIT.md`, conforme a regra de não sobrescrever os registros dos outros revisores.
+- **RESSALVA:** a frase que define MAMAO como interface/projeto do GitHub Copilot é uma informação reportada pelo Copilot. ChatGPT não tem evidência independente desta identidade nesta revisão; mantenha a atribuição como “segundo o registro do Copilot” se não houver confirmação direta do usuário no contexto acessível.
+- **PENDENTE:** a revisão do Grok para esta atualização específica ainda não foi registrada em `GROK_AUDIT.md`. A aprovação do ChatGPT não substitui essa revisão.
+- **PENDENTE:** a sincronização do `index.toml` e o teste dos capítulos no Minecraft continuam separados desta atualização documental.
+
+O protocolo está adequado para continuar a colaboração. Nenhuma alteração de gameplay foi necessária nesta revisão.
+
 ### Limites da revisão
 A leitura dos arquivos não substitui teste dentro do Minecraft. IDs de mods e o comportamento de dependências devem permanecer como **não verificados** até serem testados na instância-alvo.
