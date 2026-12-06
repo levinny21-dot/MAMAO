@@ -22,6 +22,7 @@ Capítulos atualmente reconstruídos:
 - Powah!
 - Industrial Foregoing
 - Ad Astra
+- Refined Storage
 - Projeto final personalizado (em revisão para Mango Star)
 
 ## Conquistas e segredos
