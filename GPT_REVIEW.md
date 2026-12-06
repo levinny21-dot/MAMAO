@@ -51,6 +51,13 @@ Branch analisada: `main`.
 - [ ] Confirmar os IDs contra o JAR exato `ExtremeReactors2-1.21.1-2.4.28.jar` e testar o capítulo no jogo.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Colossal Reactors
+- [x] Criado `f600000000000001.snbt` com 6 quests encadeadas.
+- [x] Namespace `colossal_reactors` e IDs de itens/blocos conferidos nas classes `ModItems`, `ModBlocks` e `ColossalReactors` da branch `1.21.1` do projeto oficial.
+- [x] Mango Star agora exige também as 6 quests de Colossal Reactors; total de 87 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `colossal_reactors-2.6.0.1.2-neoforge-1.21.1.jar`.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 19 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
