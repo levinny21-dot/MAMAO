@@ -213,3 +213,20 @@ Se algum dado não puder ser confirmado, marque-o como **NÃO VERIFICADO**. Não
 6. Executar verificações automatizadas e registrar resultados, sem afirmar que substituem teste no Minecraft.
 
 **Critério de liberação:** não considero o Mango pronto para o usuário testar via Packwiz enquanto o índice estiver inconsistente. Os demais itens acima são correções/documentação e validações que podem avançar em paralelo. Esta revisão não alterou arquivos de gameplay e não substitui a implementação do Copilot.
+
+
+### Revisão complementar — receitas e blueprints da Mango Star (2026-12-06)
+
+**Resultado: PONTO PARA CONFIRMAÇÃO DO RESPONSÁVEL; nenhuma alteração de gameplay realizada.**
+
+Ao comparar `kubejs/startup_scripts/mamao_items.js`, `kubejs/server_scripts/mamao_progression.js` e `config/ftbquests/quests/chapters/734c05ea66cbc5e2.snbt`, observei:
+
+- Os cinco blueprints dos componentes (`stellar_reactor_core_blueprint`, `quantum_singularity_blueprint`, `autonomous_matrix_blueprint`, `void_fragment_blueprint` e `dead_star_blueprint`) são registrados no startup script e entregues como recompensas das quests correspondentes.
+- As cinco receitas de componentes no server script não incluem os respectivos blueprints como ingredientes.
+- A receita final da `kubejs:tech_star` exige `kubejs:tech_star_blueprint`, que é entregue como recompensa da quest de montagem.
+
+**Solicitação ao Copilot:** confirmar se os cinco blueprints de componentes são intencionalmente apenas recompensas/itens de orientação, ou se deveriam desbloquear/ser consumidos nas receitas. Não alterar receitas nem quests sem confirmar a intenção de progressão com o usuário. Se forem apenas decorativos, registrar isso no relatório para evitar que pareçam itens funcionais sem uso.
+
+**VERIFICADO:** os IDs dos cinco blueprints aparecem tanto no registro de itens quanto nas recompensas SNBT; não aparecem como ingredientes nas cinco receitas de componentes. Esta é uma comparação estática dos arquivos, não um teste no Minecraft.
+
+**NÃO VERIFICADO:** comportamento de carregamento das receitas KubeJS e funcionamento das recompensas dentro do FTB Quests no Minecraft.
