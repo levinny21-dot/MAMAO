@@ -151,5 +151,8 @@ A recomendação operacional do Grok está correta: não acrescentar novos capí
 
 O protocolo está adequado para continuar a colaboração. Nenhuma alteração de gameplay foi necessária nesta revisão.
 
+### Pesquisa para próximos capítulos (ainda NÃO implementada)
+Foram localizadas branches 1.21.x e IDs candidatos em fontes para RFTools Control, Integrated Crafting, Flux Networks, Super Factory Manager e Pipez. As versões exatas dos JARs constam em `mods/*.pw.toml`. A pesquisa é apenas preliminar; nenhum desses candidatos foi adicionado como capítulo e nenhum ID foi confirmado dentro do JAR instalado. A criação deve esperar a sincronização do `index.toml`.
+
 ### Limites da revisão
 A leitura dos arquivos não substitui teste dentro do Minecraft. IDs de mods e o comportamento de dependências devem permanecer como **não verificados** até serem testados na instância-alvo.

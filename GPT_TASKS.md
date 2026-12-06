@@ -63,6 +63,14 @@ Este arquivo é a fila comum entre ChatGPT, GitHub Copilot e Grok. Atualize o st
 - [ ] GeOre e GeOre Additions — avaliar se oferecem tarefas verificáveis relevantes ou apenas geração de minérios.
 - [ ] Revisar os demais mods de conteúdo do inventário de 313 arquivos; bibliotecas, correções e addons puramente de compatibilidade não precisam de capítulo.
 
+### Pesquisa preliminar de mods candidatos (sem criar capítulos)
+As referências abaixo foram localizadas em branches de código-fonte 1.21.x. Isso **não confirma** os IDs dentro dos JARs Packwiz; manter como NÃO VERIFICADO até inspecionar os arquivos exatos.
+- [ ] **RFTools Control** — JAR `rftoolscontrol-1.21-8.0.4.jar`; branch `1.21_neo`; candidatos a validar: `rftoolscontrol:programmer`, `processor`, `workbench`, `node`, `cpu_core_500`, `ram_chip`, `network_card`, `program_card`.
+- [ ] **Integrated Crafting** — JAR `integratedcrafting-1.21.1-neoforge-1.8.2.jar`; branch `master-1.21`; candidatos: `integratedcrafting:part_interface_crafting`, `part_interface_crafting_attuned`, `part_crafting_writer`.
+- [ ] **Flux Networks** — JAR `FluxNetworks-1.21.1-8.0.0.jar`; branch `1.21`; candidatos: `fluxnetworks:flux_dust`, `flux_core`, `flux_controller`, `basic_flux_storage`, `flux_plug`, `flux_point`, `herculean_flux_storage`, `gargantuan_flux_storage`.
+- [ ] **Super Factory Manager** — JAR `Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar`; branch `1.21.1`; candidatos: `sfm:manager`, `cable`, `buffer`, `form`, `labelgun`, `printing_press`, `network_tool`.
+- [ ] **Pipez** — JAR/version a conferir em `mods/pipez.pw.toml`; branch `1.21.1`; candidatos: `pipez:item_pipe`, `fluid_pipe`, `energy_pipe`, `gas_pipe`, `universal_pipe`, `wrench`, `filter_destination_tool`. O capítulo não foi publicado.
+
 ### Auditoria final
 - [ ] Sem IDs duplicados de quests, tasks ou rewards.
 - [ ] Sem dependências apontando para quests inexistentes.
