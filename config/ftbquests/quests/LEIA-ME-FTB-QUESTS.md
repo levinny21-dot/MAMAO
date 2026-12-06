@@ -23,6 +23,7 @@ Capítulos atualmente reconstruídos:
 - Industrial Foregoing
 - Ad Astra
 - Refined Storage
+- Modern Industrialization
 - Mango Star (projeto final; o bloqueio por conclusão de todos os mods será configurado ao terminar os capítulos)
 
 ## Conquistas e segredos

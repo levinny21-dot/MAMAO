@@ -9,7 +9,7 @@ A proposta é oferecer uma experiência de progressão tecnológica com liberdad
 - Progressão voltada para tecnologia, máquinas e automação.
 - Exploração e desafios de diferentes mods.
 - Missões organizadas pelo **FTB Quests**, com objetivos e dependências.
-- Receitas e itens personalizados para a progressão da Tech Star.
+- Receitas e itens personalizados para a progressão da Mango Star.
 - Experiência sandbox: as missões orientam o jogador, mas não obrigam a seguir um único caminho.
 
 ## 📋 Requisitos
