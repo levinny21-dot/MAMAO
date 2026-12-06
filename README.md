@@ -1,4 +1,4 @@
-# 🥭 MAMAO
+# 🥭 Mango
 
 Modpack de **Minecraft 1.21.1** com foco em tecnologia, indústria, automação e exploração, gerenciado pelo [Packwiz](https://packwiz.infra.link/).
 
@@ -77,4 +77,4 @@ O conteúdo, as missões e as configurações podem receber atualizações e cor
 
 ---
 
-**MAMAO** — tecnologia, automação e liberdade para construir do seu jeito.
+**Mango** — tecnologia, automação e liberdade para construir do seu jeito.
