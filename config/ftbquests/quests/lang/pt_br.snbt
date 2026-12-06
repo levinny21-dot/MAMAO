@@ -8,8 +8,9 @@
 	chapter.98294253F9C57CA6.title: "Armazenamento e Redes"
 	chapter.B10755CE2F9B0286.title: "Energia e Reatores"
 	chapter.B9407D81B1F82144.title: "Automação Universal"
-	chapter_group.71E988C2D8F7E2AC.title: "GUIA TECNOLÓGICO"
 	chapter_group.BA4774ABEF2D3DD0.title: "PROJETO FINAL"
+	chapter_group.71E988C2D8F7E2AC.title: "TECNOLOGIA"
+	chapter_group.C1A7D3E9B52F6408.title: "OUTROS"
 	quest.13B53720C05E3C94.quest_desc: [
 		"Planeje áreas de produção, armazenamento, energia e logística. Deixe espaço para ampliar cada setor."
 	]
@@ -223,8 +224,6 @@
 
   chapter.E100000000000001.title: "Progressão Industrial"
   chapter.E200000000000001.title: "Desafios e Chefes"
-  chapter_group.71E988C2D8F7E2AC.title: "TECNOLOGIA"
-  chapter_group.C1A7D3E9B52F6408.title: "OUTROS"
   quest.E100000000000010.title: "Liga Infundida"
   quest.E100000000000010.quest_desc: ["Fabrique quatro Ligas Infundidas. Esta liga é a base da cadeia de fabricação tecnológica do MAMAO."]
   quest.E100000000000011.title: "Núcleo de Máquina"
