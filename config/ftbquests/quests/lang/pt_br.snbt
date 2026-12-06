@@ -253,10 +253,6 @@
   quest.E200000000000014.quest_desc: ["Enfrente o Sculk Centipede e sobreviva ao perigo do mundo profundo."]
   quest.E200000000000015.title: "Guardião Dracônico"
   quest.E200000000000015.quest_desc: ["Derrote o Draconic Guardian. Este é um dos maiores desafios tecnológicos do modpack."]
-  quest.E200000000000016.title: "Cavaleiro do Caos"
-  quest.E200000000000016.quest_desc: ["Localize e derrote o Fallen Chaos Knight, uma ameaça poderosa do Born in Chaos."]
-  quest.E200000000000017.title: "Krampus"
-  quest.E200000000000017.quest_desc: ["Encontre e derrote Krampus, uma das criaturas mais perigosas do Born in Chaos."]
   quest.E200000000000018.title: "Guardião Ancião"
   quest.E200000000000018.quest_desc: ["Derrote um Elder Guardian em um monumento oceânico."]
   task.E100000000000110.title: "Tenha quatro Ligas Infundidas no inventário."
@@ -273,8 +269,6 @@
   task.E200000000000113.title: "Derrote o Shattered."
   task.E200000000000114.title: "Derrote o Sculk Centipede."
   task.E200000000000115.title: "Derrote o Draconic Guardian."
-  task.E200000000000116.title: "Derrote o Fallen Chaos Knight."
-  task.E200000000000117.title: "Derrote Krampus."
   task.E200000000000118.title: "Derrote um Elder Guardian."
   quest.69C8789B850D482D.quest_desc: ["Fabrique o Núcleo do Reator Estelar com os componentes industriais do Oritech."]
   quest.33355242B44453B1.quest_desc: ["Monte uma Singularidade Quântica usando os componentes do AE2 e materiais dracônicos."]
