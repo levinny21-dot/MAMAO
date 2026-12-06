@@ -100,6 +100,7 @@ Atualizações diretas do usuário (2026-12-06): o participante Grok é Caio; ne
 
 ### Estado desta execução
 - **VERIFICADO:** o `main` remoto mais recente foi integrado por merge normal `649f2f000b19e647922eadca7c1ee139c047d92e`, preservando os commits e a revisão do GPT.
+- **VERIFICADO:** publicação fast-forward concluída; `main` foi confirmado no commit `398924ac1c10ebf5ab35da0b215b63eec57eee3e`. A branch remota candidata foi removida somente depois da verificação de que não havia trabalho exclusivo não integrado.
 - **VERIFICADO:** `pack.toml` agora usa o nome Mango; o índice foi regenerado via Packwiz, mantendo 359 entradas e 30/30 capítulos, sem entradas ou capítulos removidos; hashes conferidos e `packwiz list` aprovado.
 - **VERIFICADO:** totais do guia FTB Quests corrigidos de 35/10 para 140/27 após recontagem; a URL do README usa o nome canônico do repositório.
 - **VERIFICADO:** a pasta `config/ftbquests/quests` e os 30 capítulos foram preservados; nenhuma exclusão/substituição de arquivos ou capítulos, nenhum mod/capítulo novo ou funcionalidade.
