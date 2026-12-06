@@ -21,11 +21,11 @@ Este arquivo é a fila comum entre ChatGPT, GitHub Copilot e Grok. Atualize o st
 ### Correções e integridade
 - [x] Criar contexto compartilhado e protocolo de colaboração.
 - [x] Revisão cruzada: ChatGPT aprovou o protocolo no commit `6f39ab2` com ressalva de atribuição e Grok aprovou com duas correções; SHA e atribuição de MAMAO foram corrigidos nos registros.
-- [ ] Confirmar a identificação de cada participante: nome preferido, plataforma/provedor (se souber), papel no Mango e em nome de qual IA fala; não presumir identidade sem confirmação.
+- [ ] Confirmar os campos restantes da identificação: autoidentificação do ChatGPT ainda pendente; MAMAO/GitHub Copilot respondeu em `COPILOT_REPORT.md` (modelo subjacente **NÃO VERIFICADO** no modo Auto) e o usuário confirmou diretamente que Grok é Caio.
 - [x] Corrigir chaves duplicadas e antigas na tradução da jornada Vanilla.
 - [x] Completar as traduções das tarefas de componentes da Mango Star.
-- [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff. Atenção: a auditoria atual encontrou 9 entradas obsoletas e 28 capítulos atuais ausentes.
-- [ ] Após o usuário atualizar o índice, retomar a criação de capítulos para os mods restantes; não acrescentar novos arquivos de capítulo enquanto o índice estiver dessincronizado.
+- [x] Atualizar `index.toml` com `packwiz refresh` e conferir o diff: 30/30 capítulos indexados, 0 entradas obsoletas e 0 capítulos ausentes. Como `core.autocrlf=true` neste Windows, o índice final foi gerado pelo Packwiz em cópia temporária reconstruída dos blobs Git canônicos; só `index.toml`/`pack.toml` gerados foram copiados. `.packwizignore` exclui os cinco documentos de coordenação.
+- [ ] Depois de integrar o índice sincronizado, avaliar os mods restantes conforme a fila. Não criar capítulos nesta etapa; IDs dos mods continuam dependentes dos JARs exatos.
 - [ ] Validar a sintaxe SNBT de todos os capítulos no jogo/FTB Quests.
 - [ ] Verificar que cada quest e task possui chave de tradução única e correspondente.
 
@@ -72,6 +72,14 @@ As referências abaixo foram localizadas em branches de código-fonte 1.21.x. Is
 - [ ] **Super Factory Manager** — JAR `Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar`; branch `1.21.1`; candidatos: `sfm:manager`, `cable`, `buffer`, `form`, `labelgun`, `printing_press`, `network_tool`.
 - [ ] **Pipez** — JAR/version a conferir em `mods/pipez.pw.toml`; branch `1.21.1`; candidatos: `pipez:item_pipe`, `fluid_pipe`, `energy_pipe`, `gas_pipe`, `universal_pipe`, `wrench`, `filter_destination_tool`. O capítulo não foi publicado.
 
+### Tarefa prioritária — preparar versão candidata para teste do usuário
+- Estado: em andamento; não declarar a versão instalável nem testada até resolver os bloqueios abaixo.
+- Revisão-base informada: `2aff48604b943f6946cc59629a54de9cf92574ef`.
+- Escopo: Packwiz, integridade FTB Quests, scripts/dados KubeJS e Mango Star, documentação e verificações automatizadas disponíveis.
+- Resultado nesta etapa: índice Packwiz sincronizado e verificações estáticas documentais registradas em `COPILOT_REPORT.md`; nenhum capítulo novo ou alteração de gameplay.
+- Bloqueios: a pasta `mods/` contém apenas `cc-tweaked-1.21.1-forge-1.121.0.jar`, não os JARs necessários para conferir os IDs exatos; nenhuma instância limpa/Minecraft foi disponibilizada para este trabalho. As ações necessárias são disponibilizar os JARs exatos e testar o pack dentro do Minecraft.
+- Direção do usuário nesta etapa: não solicitar nem aguardar nova revisão do Grok; informá-lo ao GPT por estes arquivos e preservar `GROK_AUDIT.md`.
+
 ### Auditoria final
 - [ ] Sem IDs duplicados de quests, tasks ou rewards.
 - [ ] Sem dependências apontando para quests inexistentes.
@@ -81,3 +89,5 @@ As referências abaixo foram localizadas em branches de código-fonte 1.21.x. Is
 
 ## Estado
 A fila acima é um plano de trabalho. Os itens marcados como concluídos foram verificados no branch atual; os demais continuam pendentes.
+
+Atualizações diretas do usuário (2026-12-06): o participante Grok é Caio; nesta etapa, deixar Grok de lado, sem solicitar/aguardar nova revisão, e priorizar a candidata. A identificação de Caio veio do usuário. A orientação sobre Grok é específica desta etapa, não uma mudança geral no papel de auditor.
