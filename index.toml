@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "a1faa02a9eac85a47938c6f41271888f866cfabf50105a39b68027873432b8b4"
+hash = "38544992391347ebfe147e9043c36b0c0215f150b8b206c2a26f97ad6e36108f"
 
 [[files]]
 file = "config/barista/Info.txt"
@@ -15,6 +15,78 @@ hash = "fcdf86d7c5911ae521ac972ec70cd877143a92325d6191f18106cb2707855119"
 [[files]]
 file = "config/barista/icon/icon.png"
 hash = "7574dcf624c5a0b2660574977e6491fa28711f68f076b941abb63d8bfadacf51"
+
+[[files]]
+file = "config/ftbquests/quests/LEIA-ME-FTB-QUESTS.md"
+hash = "79ba49d4f271d771d2be75ef42a2d36988365df68a1be1a29a4a239c472e4152"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "18f2823cb41d2b5db83b17e21d96c0cf799dae1175cdeba7faeac588e070b421"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/13a5109f3fab6ea0.snbt"
+hash = "c1d139f0723e78540cfab521634851f6ffb4e3bf6cd50cb49b0fb79f81c8b012"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/1857d4bef87b3527.snbt"
+hash = "74188895e6fdfe8f9f01de21f3e1fd197818e099dd179c0cc43478bac4e9710b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/2116af96cd7dccc2.snbt"
+hash = "3820ebabea516229c96b70a54a5f0f90b915436bf833fcbeda85ebe602a4243d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/35bc3516990ef01a.snbt"
+hash = "a2bc491f15f0ca060220eee097a8a65b4d80512b2c62c12a488d3ab4bfc8b05b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/6291dff916f69d0a.snbt"
+hash = "d4769bed054457f5d9fff6443933ef831f392f2ee3634ef8c16bb5940731a1d0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/734c05ea66cbc5e2.snbt"
+hash = "6e67185c482862e979008a7767fc134be22fe1cb6e0a715c57cc7746d42a26fc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/98294253f9c57ca6.snbt"
+hash = "5b7ca39e388c524d130eaa1afd5faaccd9d21bd37aed5c99663d91faf12e2a0f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/b10755ce2f9b0286.snbt"
+hash = "3fa75775e2b7928d405bc6700f15e8c6603042b4ceb8a0a9e457725e37da0ecc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/b9407d81b1f82144.snbt"
+hash = "987fb63a2b0936cb4514f4b998df0619e4c01e3e9a3ae20f26ba88ed5e12bbfa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/e100000000000001.snbt"
+hash = "3fe29ba3abccb444eb0681fa7d30d985bc1b3d99347198a09a1647e2a70a9db2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/e200000000000001.snbt"
+hash = "ef0a52b7ca70a29f5b6e575029657d13dc2a039279df731816d54660cf0ee6ba"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "cbe4eb376b13908e6a0c43f5036f20a49dba348ef592555b8cf60497b6bc651f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br.snbt"
+hash = "0c9832f0976b6ca9bb2116b16a65f095e0f41f3fd3e6b91c6036c10c1db1fabb"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/pt_br.json"
+hash = "f6a55ed5164840e3f6f3b3eaf33ac65da1d74717163c12d42c98cd3c2eedc96a"
+
+[[files]]
+file = "kubejs/server_scripts/mamao_progression.js"
+hash = "b69e331ba5eeb7ef29a3ad16ae88385506a58b971dc2be744bf3c50e788cbb58"
+
+[[files]]
+file = "kubejs/startup_scripts/mamao_items.js"
+hash = "bd7537bccf060bf310c223025816d0bad05b9d8ae6ce9a305cd5b5b52d400745"
 
 [[files]]
 file = "mods/actually-additions-tiers.pw.toml"
