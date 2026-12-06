@@ -87,14 +87,14 @@ Branch analisada: `main`.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
 ### Problemas ainda abertos
-- `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 23 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
+- `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 24 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
 - IDs de itens e entidades dos capítulos de mods ainda precisam ser confirmados contra os arquivos/registries das versões instaladas.
 - Sintaxe e comportamento de dependências cross-chapter ainda precisam ser testados em jogo.
 
 ### Contagem observada
-- 25 capítulos SNBT.
-- 141 quests e 169 tasks nos capítulos atuais: 23 Vanilla, 4 de chefes de Minecraft, 107 nos 21 capítulos de mods e 7 do projeto Mango Star.
+- 26 capítulos SNBT.
+- 148 quests e 180 tasks nos capítulos atuais: 23 Vanilla, 4 de chefes de Minecraft, 114 nos 22 capítulos de mods e 7 do projeto Mango Star.
 - Nenhum ID de quest ou task duplicado entre os capítulos na auditoria automatizada.
 - Nenhuma dependência de quest quebrada; todas as 66 dependências da montagem da Mango Star apontam para quests existentes.
 - Seis tasks do capítulo Mango Star estavam sem tradução antes desta correção.

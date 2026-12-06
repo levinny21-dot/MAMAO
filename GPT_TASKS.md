@@ -17,7 +17,7 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [x] Criar contexto compartilhado e protocolo de colaboração.
 - [x] Corrigir chaves duplicadas e antigas na tradução da jornada Vanilla.
 - [x] Completar as traduções das tarefas de componentes da Mango Star.
-- [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff. Atenção: a auditoria atual encontrou 9 entradas obsoletas e 23 capítulos atuais ausentes.
+- [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff. Atenção: a auditoria atual encontrou 9 entradas obsoletas e 24 capítulos atuais ausentes.
 - [ ] Validar a sintaxe SNBT de todos os capítulos no jogo/FTB Quests.
 - [ ] Verificar que cada quest e task possui chave de tradução única e correspondente.
 
