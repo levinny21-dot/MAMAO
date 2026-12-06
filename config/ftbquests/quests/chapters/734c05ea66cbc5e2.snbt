@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "734c05ea66cbc5e2"
-	group: ""
+	group: "BA4774ABEF2D3DD0"
 	icon: {
 		id: "kubejs:tech_star"
 	}
@@ -145,8 +145,12 @@
 		{
 			can_repeat: true
 			dependencies: [
+				"69C8789B850D482D"
 				"33355242B44453B1"
+				"563104A571D6DA3B"
 				"6BD3B4644B3B9D1A"
+				"6ABDA458BAF4AA3F"
+				"201DC6C0DB652E80"
 			]
 			id: "7B94EBACD404E256"
 			optional: true
