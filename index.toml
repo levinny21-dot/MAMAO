@@ -33,12 +33,20 @@ file = "config/ftbquests/quests/chapters/V100000000000001.snbt"
 hash = "3487550a6ba2e17de697f6e673df5e34101e498a77a095cd6900742fda2e05d7"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/a310000000000001.snbt"
+hash = "77574ccb1fbef39a18221d13d9e9674fde66c32483032bf547392012aa478213"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/a320000000000001.snbt"
+hash = "0eea2406e6956d18e0afd5951663bf9980ac055beefc0489b70536b6eaaaf9cd"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/e100000000000001.snbt"
 hash = "238b0feef78b9e024e352764c7e325e07680308d3825829768451d12e61940f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/e300000000000001.snbt"
-hash = "1c5c598975c1237eede25647c695e99988d286c7fd43954bbb230a40a90026c0"
+hash = "ee480f197359b7bd864a7ec710d37645bb80abc49acece680bf5e767bb4e991d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/e400000000000001.snbt"
@@ -150,7 +158,7 @@ hash = "cbe4eb376b13908e6a0c43f5036f20a49dba348ef592555b8cf60497b6bc651f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "947591c6801ee3177b3a11df8b5e4c854a219c0a2184c04e7685e5fdb036d239"
+hash = "912953424036e1b76d36924568f1ce4aac6329918af7d37e617734e3907b780a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/pt_br.json"
