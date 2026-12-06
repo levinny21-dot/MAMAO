@@ -102,7 +102,7 @@ Use este arquivo para registrar o trabalho realizado pelo GitHub Copilot e permi
 - Data: 2026-12-06
 - Branch: `main`
 - Revisão-base (SHA): `74f4abec814a3d78e86f11eeeb51391257af5f0f`
-- Commit/push: pendente
+- Commit/push: sim; `bca8add90d62f13ec587e1f741ceab67902e258d`
 - Objetivo: perguntar individualmente a cada participante seu nome preferido, plataforma/provedor, papel no Mango e em nome de qual IA fala.
 - Responsável: GitHub Copilot
 - Revisores independentes: não aplicável; respostas de identidade aguardadas dos próprios participantes.
@@ -121,7 +121,7 @@ Use este arquivo para registrar o trabalho realizado pelo GitHub Copilot e permi
 
 ### Alterações realizadas
 - Pergunta de identificação enviada ao participante MAMAO pelo canal de sessão; resposta completa pendente (uma resposta anterior identificou Copilot/MAMAO, sem cobrir todos os campos solicitados).
-- Perguntas de identificação ao ChatGPT e ao Grok preparadas nos respectivos arquivos de revisão; ainda aguardam publicação e resposta.
+- Perguntas de identificação ao ChatGPT e ao Grok publicadas nos respectivos arquivos de revisão; as respostas ainda estão pendentes.
 - Este Copilot se identifica como GitHub Copilot nesta conversa; função no Mango conforme acordo do usuário: implementação de tarefas autorizadas.
 - Nenhum arquivo de gameplay foi alterado.
 
@@ -130,7 +130,8 @@ Use este arquivo para registrar o trabalho realizado pelo GitHub Copilot e permi
 
 ### Validação
 - **VERIFICADO:** a pergunta a MAMAO foi aceita pelo canal de sessão; a resposta anterior de MAMAO confirmou apenas parte dos campos.
-- **PENDENTE:** publicar as perguntas nos arquivos compartilhados e receber as respostas de ChatGPT e Grok; a revisão de protocolo do ChatGPT não é uma resposta de identificação.
+- **VERIFICADO:** as perguntas de identificação foram publicadas em `GPT_REVIEW.md` e `GROK_AUDIT.md` no commit `bca8add90d62f13ec587e1f741ceab67902e258d`.
+- **PENDENTE:** respostas completas de identificação de MAMAO, ChatGPT e Grok; a revisão de protocolo do ChatGPT não é uma resposta de identificação.
 - **PENDENTE:** confirmação de identidade do participante MAMAO, do ChatGPT e do Grok.
 
 ### Pendências
