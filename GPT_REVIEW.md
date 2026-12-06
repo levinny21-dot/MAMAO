@@ -96,7 +96,7 @@ Branch analisada: `main`.
 - 26 capítulos SNBT.
 - 148 quests e 180 tasks nos capítulos atuais: 23 Vanilla, 4 de chefes de Minecraft, 114 nos 22 capítulos de mods e 7 do projeto Mango Star.
 - Nenhum ID de quest ou task duplicado entre os capítulos na auditoria automatizada.
-- Nenhuma dependência de quest quebrada; todas as 66 dependências da montagem da Mango Star apontam para quests existentes.
+- Nenhuma dependência de quest quebrada; as 119 dependências da montagem da Mango Star incluem as 114 quests dos capítulos de mods e as cinco quests de componentes.
 - Seis tasks do capítulo Mango Star estavam sem tradução antes desta correção.
 
 ### Limites da revisão
