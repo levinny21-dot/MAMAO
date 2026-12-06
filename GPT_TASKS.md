@@ -20,7 +20,8 @@ Este arquivo é a fila comum entre ChatGPT, GitHub Copilot e Grok. Atualize o st
 
 ### Correções e integridade
 - [x] Criar contexto compartilhado e protocolo de colaboração.
-- [ ] Revisão cruzada: ChatGPT e Grok revisar o protocolo multiassistente atualizado em `GPT_MANGO_CONTEXT.txt`, `GPT_TASKS.md` e `COPILOT_REPORT.md`; registrar respostas nos arquivos próprios (`GPT_REVIEW.md` e `GROK_AUDIT.md`) sem sobrescrever o histórico.
+- [x] Revisão cruzada: ChatGPT aprovou o protocolo no commit `6f39ab2` com ressalva de atribuição e Grok aprovou com duas correções; SHA e atribuição de MAMAO foram corrigidos nos registros.
+- [ ] Confirmar a identificação de cada participante: nome preferido, plataforma/provedor (se souber), papel no Mango e em nome de qual IA fala; não presumir identidade sem confirmação.
 - [x] Corrigir chaves duplicadas e antigas na tradução da jornada Vanilla.
 - [x] Completar as traduções das tarefas de componentes da Mango Star.
 - [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff. Atenção: a auditoria atual encontrou 9 entradas obsoletas e 28 capítulos atuais ausentes.
