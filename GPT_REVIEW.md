@@ -72,6 +72,13 @@ Branch analisada: `main`.
 - [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `electrodynamics-1.21.1-1.1.1.jar`.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Modular Routers
+- [x] Criado `f900000000000001.snbt` com 6 quests encadeadas.
+- [x] Namespace `modularrouters` e IDs do Modular Router, Blank Module, Sender/Puller/Breaker Modules e Speed Upgrade confirmados nas classes `ModularRouters`, `ModItems` e `ModBlocks` da branch `MC1.21-master`.
+- [x] Mango Star agora exige também as 6 quests de Modular Routers; total de 107 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `modular-routers-13.2.7+mc1.21.1.jar`.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 21 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.

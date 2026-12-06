@@ -35,6 +35,7 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [x] Criar capítulo de Colossal Reactors com 6 quests de reator, processamento e turbina.
 - [x] Criar capítulo de Nuclear Science com 7 quests de proteção, combustível, reator e geração.
 - [x] Criar capítulo de Electrodynamics com 7 quests de materiais, compressão, energia, processamento e ferramentas.
+- [x] Criar capítulo de Modular Routers com 6 quests de roteamento, módulos e upgrades.
 - [x] Fazer a Mango Star depender das 35 quests dos dez capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
 - [ ] Conferir em jogo se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
 
