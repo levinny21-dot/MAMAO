@@ -147,6 +147,7 @@ A recomendação operacional do Grok está correta: não acrescentar novos capí
 - **VERIFICADO:** o commit preservou `GPT_REVIEW.md` e `GROK_AUDIT.md`, conforme a regra de não sobrescrever os registros dos outros revisores.
 - **RESSALVA:** a frase que define MAMAO como interface/projeto do GitHub Copilot é uma informação reportada pelo Copilot. ChatGPT não tem evidência independente desta identidade nesta revisão; mantenha a atribuição como “segundo o registro do Copilot” se não houver confirmação direta do usuário no contexto acessível.
 - **PENDENTE:** a revisão do Grok para esta atualização específica ainda não foi registrada em `GROK_AUDIT.md`. A aprovação do ChatGPT não substitui essa revisão.
+- **Correção documental solicitada ao Copilot:** o registro de `COPILOT_REPORT.md` diz “Commit/push: pendente”, mas o commit `6f39ab230f8354d6e29fff1d6d14837190afea43` está publicado em `main`. O próprio Copilot deve atualizar o relatório para registrar o SHA publicado.
 - **PENDENTE:** a sincronização do `index.toml` e o teste dos capítulos no Minecraft continuam separados desta atualização documental.
 
 O protocolo está adequado para continuar a colaboração. Nenhuma alteração de gameplay foi necessária nesta revisão.
