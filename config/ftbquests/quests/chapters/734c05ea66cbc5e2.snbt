@@ -1,0 +1,195 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "734c05ea66cbc5e2"
+	group: ""
+	icon: {
+		id: "kubejs:tech_star"
+	}
+	id: "734C05EA66CBC5E2"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			id: "69C8789B850D482D"
+			optional: true
+			rewards: [
+				{
+					id: "1F31A531E63E2C1D"
+					item: {
+						count: 1
+						id: "kubejs:stellar_reactor_core_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "0CD32723666AFE18"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "3C26D71B1B6CB3B3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			id: "33355242B44453B1"
+			optional: true
+			rewards: [
+				{
+					id: "1B970316949C59DC"
+					item: {
+						count: 1
+						id: "kubejs:quantum_singularity_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "309C4DD67898344C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "384C2E4608AD84E9"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			id: "563104A571D6DA3B"
+			optional: true
+			rewards: [
+				{
+					id: "735AA8E4E194C5B8"
+					item: {
+						count: 1
+						id: "kubejs:autonomous_matrix_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "524E538AE387FCC8"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "155147F3A19843F7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			id: "6BD3B4644B3B9D1A"
+			optional: true
+			rewards: [
+				{
+					id: "09EABF9E822DBFD5"
+					item: {
+						count: 1
+						id: "kubejs:void_fragment_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "0DBA2FF1918ABDF5"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "15100B86ECBD7806"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["201DC6C0DB652E80"]
+			id: "6ABDA458BAF4AA3F"
+			optional: true
+			rewards: [
+				{
+					id: "09A505294105009C"
+					item: {
+						count: 1
+						id: "kubejs:dead_star_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "45B4F1EF10939657"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "200202134B98B4FB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"33355242B44453B1"
+				"6BD3B4644B3B9D1A"
+			]
+			id: "7B94EBACD404E256"
+			optional: true
+			rewards: [
+				{
+					id: "1BECD2EE97D4F6BE"
+					item: {
+						count: 1
+						id: "kubejs:tech_star_blueprint"
+					}
+					type: "item"
+				}
+				{
+					id: "0A634F898AC0C1E6"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				id: "290EE4587CDDE16A"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7B94EBACD404E256"]
+			id: "570222AE85F3EA42"
+			optional: true
+			rewards: [{
+				id: "0629591B7A25D059"
+				type: "xp"
+				xp: 2500
+			}]
+			tasks: [{
+				consume_items: false
+				id: "12326F2CDC39DE90"
+				item: { count: 1, id: "kubejs:tech_star" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+	]
+}
