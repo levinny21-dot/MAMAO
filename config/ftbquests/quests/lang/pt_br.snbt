@@ -144,4 +144,41 @@
  quest.V100000000000033.quest_desc: ["Explore uma Cidade do End e consiga duas carapaças de Shulker. Elas serão úteis para guardar seus tesouros."]
  task.V100000000000133.title: "Tenha duas carapaças de Shulker."
 
+ chapter.E700000000000001.title: "Actually Additions"
+ chapter.E800000000000001.title: "Powah!"
+ chapter.E900000000000001.title: "Industrial Foregoing"
+ quest.E700000000000010.title: "Laser de Conversão"
+ quest.E700000000000010.quest_desc: ["Construa um Atomic Reconstructor e descubra como a energia Crystal Flux transforma materiais."]
+ quest.E700000000000011.title: "Triturador de Recursos"
+ quest.E700000000000011.quest_desc: ["Monte um Crusher para processar minérios e materiais em escala."]
+ quest.E700000000000012.title: "Cristais Empoderados"
+ quest.E700000000000012.quest_desc: ["Construa um Empowerer. Ele será essencial para produzir os cristais avançados do mod."]
+ task.E700000000000110.title: "Tenha um Atomic Reconstructor."
+ task.E700000000000111.title: "Tenha um Crusher."
+ task.E700000000000112.title: "Tenha um Empowerer."
+ quest.E800000000000010.title: "Energia de Partida"
+ quest.E800000000000010.quest_desc: ["Construa um Furnator Starter para começar a gerar energia com Powah!."]
+ quest.E800000000000011.title: "Reserva de Energia"
+ quest.E800000000000011.quest_desc: ["Monte uma Energy Cell Starter para armazenar a energia produzida."]
+ quest.E800000000000012.title: "Infusão Energética"
+ quest.E800000000000012.quest_desc: ["Construa um Energizing Orb. Com ele e os rods próximos, você poderá energizar materiais."]
+ quest.E800000000000013.title: "Cristal Niotic"
+ quest.E800000000000013.quest_desc: ["Produza um Niotic Crystal no Energizing Orb e avance para os níveis superiores de energia."]
+ task.E800000000000110.title: "Tenha um Furnator Starter."
+ task.E800000000000111.title: "Tenha uma Energy Cell Starter."
+ task.E800000000000112.title: "Tenha um Energizing Orb."
+ task.E800000000000113.title: "Tenha um Niotic Crystal."
+ quest.E900000000000010.title: "Estrutura de Máquina"
+ quest.E900000000000010.quest_desc: ["Fabrique um Simple Machine Frame, a base das máquinas do Industrial Foregoing."]
+ quest.E900000000000011.title: "Do Látex à Borracha"
+ quest.E900000000000011.quest_desc: ["Construa uma Latex Processing Unit para transformar látex em borracha."]
+ quest.E900000000000012.title: "Câmara de Dissolução"
+ quest.E900000000000012.quest_desc: ["Monte uma Dissolution Chamber para receitas industriais avançadas."]
+ quest.E900000000000013.title: "Triturador de Criaturas"
+ quest.E900000000000013.quest_desc: ["Construa um Mob Crusher e comece a automatizar a coleta de drops de criaturas."]
+ task.E900000000000110.title: "Tenha um Simple Machine Frame."
+ task.E900000000000111.title: "Tenha uma Latex Processing Unit."
+ task.E900000000000112.title: "Tenha uma Dissolution Chamber."
+ task.E900000000000113.title: "Tenha um Mob Crusher."
+
 }

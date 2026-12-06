@@ -9,7 +9,7 @@
  order_index: 0
  quest_links: [ ]
  quests: [
-  { can_repeat: false id: "E100000000000010" optional: false tasks: [{ consume_items: false id: "E100000000000110" item: { count: 4 id: "kubejs:infused_alloy" } type: "item" }] x: 0.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "E100000000000010" optional: false tasks: [{ consume_items: false id: "E100000000000110" item: { count: 4 id: "kubejs:infused_alloy" } type: "item" }] x: 0.0d y: 0.0d }
   { can_repeat: false dependencies: ["E100000000000010"] dependency_requirement: "all_completed" id: "E100000000000011" optional: false tasks: [{ consume_items: false id: "E100000000000111" item: { count: 1 id: "oritech:machine_core_1" } type: "item" }] x: 3.0d y: 0.0d }
   { can_repeat: false dependencies: ["E100000000000011"] dependency_requirement: "all_completed" id: "E100000000000012" optional: false tasks: [{ consume_items: false id: "E100000000000112" item: { count: 1 id: "oritech:assembler_block" } type: "item" }] x: 6.0d y: 0.0d }
   { can_repeat: false dependencies: ["E100000000000012"] dependency_requirement: "all_completed" id: "E100000000000013" optional: false tasks: [{ consume_items: false id: "E100000000000113" item: { count: 1 id: "oritech:processing_unit" } type: "item" }] x: 9.0d y: 0.0d }

@@ -9,6 +9,6 @@
  order_index: 2
  quest_links: [ ]
  quests: [
-  { can_repeat: false id: "E600000000000010" optional: true rewards: [{ id: "E600000000000210" item: { count: 32 id: "minecraft:diamond" } type: "item" } { id: "E600000000000211" item: { count: 16 id: "minecraft:netherite_ingot" } type: "item" } { id: "E600000000000212" type: "xp" xp: 200 }] tasks: [{ entity: "draconicevolution:draconic_guardian" id: "E600000000000110" type: "kill" value: 1L }] x: 0.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "E600000000000010" optional: true rewards: [{ id: "E600000000000210" item: { count: 32 id: "minecraft:diamond" } type: "item" } { id: "E600000000000211" item: { count: 16 id: "minecraft:netherite_ingot" } type: "item" } { id: "E600000000000212" type: "xp" xp: 200 }] tasks: [{ entity: "draconicevolution:draconic_guardian" id: "E600000000000110" type: "kill" value: 1L }] x: 0.0d y: 0.0d }
  ]
 }
