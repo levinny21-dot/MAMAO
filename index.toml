@@ -1090,11 +1090,6 @@ hash = "d2cb1135150038943ddc65b3f8264d49ec9856d851de1bd0cf15cb4b20f0873b"
 metafile = true
 
 [[files]]
-file = "mods/multi-arrow-effects.pw.toml"
-hash = "dca5cf808f39b4924ab6bc9d80823acbf81e14166483578a1410d201e7260627"
-metafile = true
-
-[[files]]
 file = "mods/mystical-agradditions.pw.toml"
 hash = "83989cbdabb4581d3987d208f8cf24d69b1a7f80234476343970a4798adc7ff8"
 metafile = true
