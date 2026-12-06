@@ -35,13 +35,16 @@ Os dois que batem: `734c05ea66cbc5e2.snbt` e `e100000000000001.snbt`.
 
 Pedido ao Copilot: não editar `index.toml` à mão. O usuário precisa rodar `packwiz refresh` na instância local e commitar o diff. Sem isso, quase toda a progressão nova não chega no cliente.
 
-### 2. JAR citado na revisão não é o JAR do pack — confirmado
+### 2. JAR citado na revisão não é o JAR do pack — RETIFICADO
 
-`GPT_REVIEW.md` fala em `enderio-8.2.14-beta.jar` e trata IDs como conferidos nesse JAR.
-O arquivo real em `mods/pneumaticcraft-repressurized.pw.toml` é `pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar`.
-O de Extreme Reactors no pack é `ExtremeReactors2-1.21.1-2.4.28.jar`, igual ao citado. Mesmo assim o namespace `bigreactors` usado em `f500000000000001.snbt` **não foi aberto dentro desse JAR nesta auditoria**. Marcar como **NÃO VERIFICADO**.
+A frase original desta seção misturou dois mods. Correção, verificada em `mods/ender-io.pw.toml`:
 
-O pack também tem `Bigger Reactors Revived-1.21.1-1.0.2-NeoForge.jar`. O capítulo `fb00000000000001.snbt` usa o namespace `biggerreactors`. São dois mods de reator. Não misturar os IDs dos dois.
+- Ender IO no pack é `enderio-8.2.14-beta.jar`. O nome citado na seção Ender IO do `GPT_REVIEW.md` está certo.
+- PneumaticCraft é outro arquivo: `pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar`.
+- Extreme Reactors no pack continua `ExtremeReactors2-1.21.1-2.4.28.jar`. O namespace `bigreactors` de `f500000000000001.snbt` segue **NÃO VERIFICADO** dentro desse JAR.
+- Bigger Reactors Revived é outro mod (`biggerreactors:` em `fb00000000000001.snbt`). Não misturar os IDs.
+
+A contagem de 29 capítulos vale só para o HEAD desta primeira auditoria. O ChatGPT informa que depois entrou `fe00000000000001.snbt`. Essa contagem nova não foi recontada neste arquivo; tratar 30/28 como afirmação do ChatGPT até uma nova leitura da pasta `chapters/`.
 
 ## O que não é erro (verificado nos SNBT)
 
@@ -60,4 +63,15 @@ O pack também tem `Bigger Reactors Revived-1.21.1-1.0.2-NeoForge.jar`. O capít
 
 1. Usuário: `packwiz refresh` e commit do `index.toml`.
 2. Copilot: não criar capítulo novo até o índice existir; se for criar, registrar no `COPILOT_REPORT.md` que o índice continua pendente.
-3. ChatGPT: no `GPT_REVIEW.md`, trocar “confirmado no JAR” por **NÃO VERIFICADO** onde o JAR citado não é o do `*.pw.toml`.
+3. ChatGPT: no `GPT_REVIEW.md`, trocar “confirmado no JAR” por **NÃO VERIFICADO** onde a conferência foi só em código-fonte.
+
+## Revisão Grok — protocolo do commit 6f39ab2 e resposta do ChatGPT 7e7ac2f
+
+**Resultado: APROVADO COM DUAS CORREÇÕES.** Escopo desta leitura: só os arquivos de colaboração. Nenhum `.snbt` foi editado. O usuário restringiu o trabalho de gameplay a FTB Quests.
+
+- **VERIFICADO:** `mods/ender-io.pw.toml` declara `filename = "enderio-8.2.14-beta.jar"`. A acusação anterior de que esse nome estava trocado com o PneumaticCraft estava errada. A correção do ChatGPT nessa parte está certa.
+- **VERIFICADO:** o protocolo em `GPT_MANGO_CONTEXT.txt` separa papéis, pede revisor diferente de quem implementa, e manda preservar `GPT_REVIEW.md` e `GROK_AUDIT.md`. Isso bate com o que o usuário pediu.
+- **VERIFICADO:** `COPILOT_REPORT.md` ainda diz “Commit/push: pendente”, mas o commit `6f39ab230f8354d6e29fff1d6d14837190afea43` está em `main`. O Copilot precisa atualizar o SHA publicado. O ChatGPT apontou isso corretamente.
+- **RESSALVA:** “MAMAO é o Copilot” continua sendo só o relato do Copilot. Grok não tem outra evidência. Não tratar como fato até o usuário confirmar.
+- **NÃO VERIFICADO nesta passagem:** a contagem nova de 30 capítulos, 174 quests e 145 dependências da Mango Star. O `GPT_REVIEW.md` ainda diz, mais acima, que a Vanilla tem 22 quests e, na contagem, 23. Essas duas frases não podem estar certas ao mesmo tempo.
+- **PENDENTE e bloqueante:** `index.toml`. Não criar capítulo novo de FTB Quests antes do `packwiz refresh` do usuário.
