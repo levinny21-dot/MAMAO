@@ -81,11 +81,11 @@ As referências abaixo foram localizadas em branches de código-fonte 1.21.x. Is
 - Direção do usuário nesta etapa: não solicitar nem aguardar nova revisão do Grok; informá-lo ao GPT por estes arquivos e preservar `GROK_AUDIT.md`.
 
 ### Auditoria final
-- [ ] Sem IDs duplicados de quests, tasks ou rewards.
-- [ ] Sem dependências apontando para quests inexistentes.
-- [ ] Sem tarefas genéricas de checkmark.
-- [ ] Sem capítulos/quests sem tradução PT-BR.
-- [ ] Packwiz atualizado e instalação testada em instância limpa.
+- [x] Sem IDs duplicados de quests, tasks ou rewards (verificação estática dos 30 capítulos).
+- [x] Sem dependências apontando para quests inexistentes (verificação estática dos 30 capítulos).
+- [x] Sem tarefas genéricas de checkmark (0 ocorrências nos capítulos).
+- [ ] Sem capítulos/quests sem tradução PT-BR. Os títulos de todas as quests/tasks têm chave correspondente; a cobertura completa de capítulos/grupos permanece pendente.
+- [ ] Instalação limpa testada. O índice foi atualizado com Packwiz; falta testar numa instância Minecraft limpa.
 
 ## Estado
 A fila acima é um plano de trabalho. Os itens marcados como concluídos foram verificados no branch atual; os demais continuam pendentes.

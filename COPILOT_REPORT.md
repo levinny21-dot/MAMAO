@@ -185,6 +185,7 @@ Use este arquivo para registrar o trabalho realizado pelo GitHub Copilot e permi
 ### Verificações realizadas
 - **VERIFICADO:** `packwiz refresh` concluiu; 30/30 capítulos estão no índice, com 0 entradas obsoletas e 0 ausentes. `packwiz list` concluiu com sucesso.
 - **VERIFICADO:** verificador read-only em 30 arquivos SNBT contou 174 quests, 218 tasks e 36 rewards; não encontrou IDs duplicados de quest, task ou reward, dependências quebradas, delimitadores desbalanceados ou títulos PT-BR ausentes/duplicados.
+- **VERIFICADO:** não há tasks do tipo `checkmark` nos 30 capítulos.
 - **VERIFICADO:** os três arquivos JSON em `kubejs/` foram parseados; os itens KubeJS citados no capítulo Mango Star estão registrados no script startup, e os IDs das receitas verificadas são únicos.
 - **NÃO VERIFICADO:** sintaxe de execução dos scripts JavaScript KubeJS; Node/um parser JavaScript não está disponível nesta cópia. A validação JSON não substitui execução dos scripts.
 - **NÃO VERIFICADO:** IDs externos de itens/blocos contra os JARs exatos. Em `mods/` há apenas `cc-tweaked-1.21.1-forge-1.121.0.jar`; os JARs de outros mods não estão disponíveis nesta cópia.
