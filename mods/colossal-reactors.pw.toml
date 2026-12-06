@@ -1,0 +1,13 @@
+name = "Colossal Reactors"
+filename = "colossal_reactors-2.6.0.1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "45340578e347081b7f57cdaf40f60e15a14e6390"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9693459
+project-id = 1479149

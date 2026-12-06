@@ -1,0 +1,13 @@
+name = "nicelight_async_loader"
+filename = "nicelight_async_loader-5.3.0-neoforge_1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "be21fa11a7cebb632deaed7f9f3830bd1e9b0141"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8911623
+project-id = 1612286

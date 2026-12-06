@@ -1,0 +1,13 @@
+name = "JEAsync"
+filename = "jeasync-mixin-1.21.1-neoforge-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7f0616bb89ae53dd328cee3da22625a7b22e43e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9862614
+project-id = 1180017

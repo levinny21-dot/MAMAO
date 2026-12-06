@@ -1,0 +1,13 @@
+name = "Smooth Loading Screen"
+filename = "smoothloadingscreen-1.1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "eebbc37396a87d0c388eddb7e7b722389cf1a16b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9863221
+project-id = 1789064

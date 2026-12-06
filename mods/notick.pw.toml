@@ -1,0 +1,13 @@
+name = "NoTick"
+filename = "NoTick-neoforge-1.1.29-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b4e3fa8382a904b94fe92384da13fda891a3b98d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8711441
+project-id = 1664562

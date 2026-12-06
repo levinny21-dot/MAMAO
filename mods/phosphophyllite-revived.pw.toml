@@ -1,0 +1,13 @@
+name = "PhosphoPhyllite Revived"
+filename = "Phosphophyllite Revived-1.21.1-1.0.2-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "495f9832a905c6f278d66a042dacf3b589e6825e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8874889
+project-id = 1689266

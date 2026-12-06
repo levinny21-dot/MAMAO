@@ -1,0 +1,13 @@
+name = "Another Config Manager"
+filename = "another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ebb9a9c857e66159046c4d15d2bc0edb612c88d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9838143
+project-id = 1719301

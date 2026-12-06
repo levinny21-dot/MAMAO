@@ -1,0 +1,13 @@
+name = "Serene Seasons Plus"
+filename = "NeoForge-Version-Serene-Seasons-Plus-1.21.1-5.2.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2cd61738024e66de8efb5cebe1382e74014b863b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9576395
+project-id = 1288843

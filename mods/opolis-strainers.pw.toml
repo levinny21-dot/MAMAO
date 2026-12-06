@@ -1,0 +1,13 @@
+name = "BBL Strainers"
+filename = "strainers-1.21.1-5.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1c8526dced191f9eb0d16f35a936526335ec62c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8103381
+project-id = 882351
