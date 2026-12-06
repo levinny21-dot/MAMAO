@@ -1,0 +1,15 @@
+{
+  "item.kubejs.infused_alloy": "Liga Infundida",
+  "item.kubejs.stellar_reactor_core": "Núcleo do Reator Estelar",
+  "item.kubejs.quantum_singularity": "Singularidade Quântica",
+  "item.kubejs.autonomous_matrix": "Matriz Autônoma",
+  "item.kubejs.void_fragment": "Fragmento do Vazio",
+  "item.kubejs.dead_star": "Estrela Morta",
+  "item.kubejs.stellar_reactor_core_blueprint": "Projeto: Núcleo do Reator Estelar",
+  "item.kubejs.quantum_singularity_blueprint": "Projeto: Singularidade Quântica",
+  "item.kubejs.autonomous_matrix_blueprint": "Projeto: Matriz Autônoma",
+  "item.kubejs.void_fragment_blueprint": "Projeto: Fragmento do Vazio",
+  "item.kubejs.dead_star_blueprint": "Projeto: Estrela Morta",
+  "item.kubejs.tech_star_blueprint": "Projeto: Tech Star",
+  "item.kubejs.tech_star": "Tech Star"
+}
