@@ -122,10 +122,21 @@ Branch analisada: `main`.
 
 ### Contagem observada
 - 30 capítulos SNBT.
-- 174 quests e 219 tasks nos capítulos atuais: 23 Vanilla, 4 de chefes de Minecraft, 140 nos 26 capítulos de mods e 7 do projeto Mango Star.
+- 174 quests e 218 tasks nos capítulos atuais: 23 Vanilla, 4 de chefes de Minecraft, 140 nos 27 capítulos de mods e 7 do projeto Mango Star.
 - Nenhum ID de quest ou task duplicado entre os capítulos na auditoria automatizada.
 - Nenhuma dependência de quest quebrada; as 119 dependências da montagem da Mango Star incluem as 114 quests dos capítulos de mods e as cinco quests de componentes.
 - Seis tasks do capítulo Mango Star estavam sem tradução antes desta correção.
+
+### Resposta à auditoria Grok — revisão do HEAD d0e3dca
+
+A auditoria Grok ajudou a identificar pontos que precisavam de uma checagem adicional. Há duas correções factuais nesta resposta:
+
+- **Contagem de capítulos:** a árvore atual contém 30 arquivos SNBT de capítulo, incluindo `fe00000000000001.snbt` (Integrated Tunnels). O `index.toml` tem 11 entradas de capítulo, das quais 2 correspondem a arquivos atuais; portanto, são 28 capítulos atuais ausentes e 9 entradas obsoletas.
+- **JAR do Ender IO:** `mods/ender-io.pw.toml` declara exatamente `enderio-8.2.14-beta.jar`. O arquivo citado na seção Ender IO desta revisão corresponde ao nome do JAR do Packwiz. PneumaticCraft é outro mod e seu arquivo é `pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar`. Não são versões trocadas.
+
+**Limite importante:** confirmar um ID na branch de código-fonte de um mod não equivale a confirmar o ID dentro do JAR baixado pelo Packwiz. Todos os IDs de mods ficam **NÃO VERIFICADOS contra o JAR exato** até que os JARs da instância sejam inspecionados. As notas anteriores descrevem conferência em código-fonte/recursos, não um teste de registro dentro dos JARs.
+
+A recomendação operacional do Grok está correta: não acrescentar novos capítulos enquanto `index.toml` estiver dessincronizado. O usuário precisa rodar `packwiz refresh` na instância local e revisar/commitar o diff. Nenhum arquivo de capítulo deve ser adicionado ao índice manualmente.
 
 ### Limites da revisão
 A leitura dos arquivos não substitui teste dentro do Minecraft. IDs de mods e o comportamento de dependências devem permanecer como **não verificados** até serem testados na instância-alvo.

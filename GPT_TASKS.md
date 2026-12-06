@@ -18,6 +18,7 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [x] Corrigir chaves duplicadas e antigas na tradução da jornada Vanilla.
 - [x] Completar as traduções das tarefas de componentes da Mango Star.
 - [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff. Atenção: a auditoria atual encontrou 9 entradas obsoletas e 28 capítulos atuais ausentes.
+- [ ] Após o usuário atualizar o índice, retomar a criação de capítulos para os mods restantes; não acrescentar novos arquivos de capítulo enquanto o índice estiver dessincronizado.
 - [ ] Validar a sintaxe SNBT de todos os capítulos no jogo/FTB Quests.
 - [ ] Verificar que cada quest e task possui chave de tradução única e correspondente.
 
@@ -41,7 +42,7 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [x] Criar capítulo de Sophisticated Storage com 7 quests de armazenamento, upgrades e integração.
 - [x] Criar capítulo de Storage Drawers com 6 quests de gavetas, upgrades e controle central.
 - [x] Criar capítulo de Integrated Tunnels com 6 quests de interfaces, importação, exportação e simulação.
-- [x] Fazer a Mango Star depender das 35 quests dos dez capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
+- [x] Fazer a Mango Star depender das 140 quests dos 27 capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
 - [ ] Conferir em jogo se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
 
 ### Auditoria final
