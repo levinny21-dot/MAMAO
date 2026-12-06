@@ -1,4 +1,4 @@
-# 🥭 Mango
+# 🥭 MANGO
 
 Modpack de **Minecraft 1.21.1** com foco em tecnologia, indústria, automação e exploração, gerenciado pelo [Packwiz](https://packwiz.infra.link/).
 
