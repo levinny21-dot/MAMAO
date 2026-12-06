@@ -72,14 +72,6 @@ As referências abaixo foram localizadas em branches de código-fonte 1.21.x. Is
 - [ ] **Super Factory Manager** — JAR `Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar`; branch `1.21.1`; candidatos: `sfm:manager`, `cable`, `buffer`, `form`, `labelgun`, `printing_press`, `network_tool`.
 - [ ] **Pipez** — JAR/version a conferir em `mods/pipez.pw.toml`; branch `1.21.1`; candidatos: `pipez:item_pipe`, `fluid_pipe`, `energy_pipe`, `gas_pipe`, `universal_pipe`, `wrench`, `filter_destination_tool`. O capítulo não foi publicado.
 
-### Tarefa prioritária — preparar versão candidata para teste do usuário
-- Estado: em andamento; não declarar a versão instalável nem testada até resolver os bloqueios abaixo.
-- Revisão-base informada: `2aff48604b943f6946cc59629a54de9cf92574ef`.
-- Escopo: Packwiz, integridade FTB Quests, scripts/dados KubeJS e Mango Star, documentação e verificações automatizadas disponíveis.
-- Resultado nesta etapa: índice Packwiz sincronizado e verificações estáticas documentais registradas em `COPILOT_REPORT.md`; nenhum capítulo novo ou alteração de gameplay.
-- Bloqueios: a pasta `mods/` contém apenas `cc-tweaked-1.21.1-forge-1.121.0.jar`, não os JARs necessários para conferir os IDs exatos; nenhuma instância limpa/Minecraft foi disponibilizada para este trabalho. As ações necessárias são disponibilizar os JARs exatos e testar o pack dentro do Minecraft.
-- Direção do usuário nesta etapa: não solicitar nem aguardar nova revisão do Grok; informá-lo ao GPT por estes arquivos e preservar `GROK_AUDIT.md`.
-
 ### Auditoria final
 - [x] Sem IDs duplicados de quests, tasks ou rewards (verificação estática dos 30 capítulos).
 - [x] Sem dependências apontando para quests inexistentes (verificação estática dos 30 capítulos).
@@ -91,3 +83,22 @@ As referências abaixo foram localizadas em branches de código-fonte 1.21.x. Is
 A fila acima é um plano de trabalho. Os itens marcados como concluídos foram verificados no branch atual; os demais continuam pendentes.
 
 Atualizações diretas do usuário (2026-12-06): o participante Grok é Caio; nesta etapa, deixar Grok de lado, sem solicitar/aguardar nova revisão, e priorizar a candidata. A identificação de Caio veio do usuário. A orientação sobre Grok é específica desta etapa, não uma mudança geral no papel de auditor.
+
+## Tarefa prioritária — fechar uma versão candidata para teste do usuário
+
+- [ ] **RESPONSÁVEL: GitHub Copilot (implementação e integração). REVISOR: ChatGPT (revisão de progressão/consistência). Grok não será acionado nesta etapa por orientação direta do usuário.**
+- Revisão-base: `2aff48604b943f6946cc59629a54de9cf92574ef` (HEAD conhecido de `main` ao abrir esta tarefa).
+- Objetivo: parar a expansão de conteúdo e preparar o estado atual do Mango para o usuário instalar e testar. Não adicionar novos mods, capítulos ou funcionalidades durante este fechamento, salvo correção indispensável identificada e documentada.
+- **Prioridade 1 — Packwiz:** verificar se o workspace do Copilot contém a instância/pasta local do modpack. Se contiver, executar `packwiz refresh`, revisar o diff real de `index.toml` e validar os hashes; não editar hashes manualmente. Se não contiver, NÃO simular o comando nem inventar hashes: registrar claramente o bloqueio, o caminho/arquivo que o usuário precisa atualizar e os comandos exatos. Não declarar o índice corrigido sem diff gerado pelo Packwiz.
+- **Prioridade 2 — integridade FTB Quests:** revisar os 30 arquivos de capítulo atuais, o índice, dependências, IDs de quests/tasks/rewards e traduções PT-BR. Corrigir referências quebradas e erros objetivos encontrados, preservando IDs existentes sempre que possível. Não criar capítulos novos.
+- **Prioridade 3 — KubeJS e Mango Star:** revisar os scripts `kubejs/startup_scripts/mamao_items.js` e `kubejs/server_scripts/mamao_progression.js`; conferir nomes/IDs dos itens personalizados, correspondência entre itens registrados e receitas, ingredientes e referências a mods. Não afirmar que IDs de mods estão confirmados sem inspecionar os JARs exatos da instância. Corrigir inconsistências comprovadas e documentar qualquer validação impossível.
+- **Prioridade 4 — identidade e documentação:** alinhar `pack.toml` (nome do pack), README, guia FTB Quests e comentários/documentos para o nome Mango e para os totais reais atuais. Remover números antigos contraditórios (por exemplo, 35 quests de mods) somente após recontagem. Atualizar instruções de instalação para uma instância limpa e versão correta do Minecraft/NeoForge/Java, sem inventar compatibilidade.
+- **Prioridade 5 — validação automatizada:** executar todos os checks disponíveis no workspace para SNBT, JSON, KubeJS, traduções, IDs duplicados e dependências inexistentes. Separar resultados em VERIFICADO / NÃO VERIFICADO / PENDENTE. Não marcar teste no Minecraft como concluído sem realmente iniciar a instância e testar.
+- **Entrega obrigatória:** publicar um relatório final em `COPILOT_REPORT.md` contendo SHA-base, arquivos alterados, resumo das correções, comandos executados, resultados dos checks, limitações e uma lista curta do que o usuário ainda precisa fazer para iniciar o teste. Atualizar os status desta tarefa e das pendências relacionadas em `GPT_TASKS.md`, sem apagar histórico ou sobrescrever conteúdo de outros participantes.
+- **Critério de aceite:** uma versão candidata coerente e instalável pelo fluxo Packwiz, com índice sincronizado por ferramenta quando o workspace permitir, documentação alinhada, scripts e quests revisados, e bloqueios restantes explicitamente listados. Se a sincronização local for impossível, entregar todo o restante pronto e destacar que o usuário precisa executar o refresh; não declarar versão pronta/instalável até isso ser resolvido.
+- **Publicação:** trabalhar em branch/fluxo seguro, preservar mudanças concorrentes e registrar o SHA de cada commit. Não substituir os arquivos de revisão do ChatGPT ou auditoria do Grok.
+
+### Estado desta execução
+- **VERIFICADO:** o índice foi sincronizado por `packwiz refresh`; 30/30 capítulos indexados, 359 hashes conferidos e `packwiz list` aprovado. O índice final foi produzido a partir dos blobs Git canônicos para evitar hashes dependentes do `core.autocrlf=true`.
+- **VERIFICADO:** a auditoria estática FTB/KubeJS e os bloqueios de JAR/runtime/Minecraft estão descritos em `COPILOT_REPORT.md`. Nenhum capítulo ou funcionalidade foi adicionado.
+- **PENDENTE/BLOQUEANTE:** não declarar instalável ou testado até conferir JARs exatos e validar em instância limpa do Minecraft. Nenhuma revisão nova de Grok será solicitada nesta etapa.
