@@ -28,6 +28,8 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [ ] Completar os capítulos dos mods que realmente possuem progressão relevante, mantendo um capítulo por mod.
 - [x] Criar capítulo introdutório do PneumaticCraft com 7 quests encadeadas.
 - [x] Criar capítulo introdutório do Ender IO com 7 quests encadeadas.
+- [x] Criar capítulo introdutório do XNet com 5 quests encadeadas.
+- [x] Criar capítulo introdutório do Integrated Dynamics com 7 quests encadeadas.
 - [x] Fazer a Mango Star depender das 35 quests dos dez capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
 - [ ] Conferir em jogo se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
 

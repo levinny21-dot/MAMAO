@@ -27,6 +27,14 @@ Branch analisada: `main`.
 - [ ] Validar o carregamento no FTB Quests e confirmar os IDs contra o JAR exato `enderio-8.2.14-beta.jar` da instância.
 - [ ] Novo capítulo ainda não consta em `index.toml`; executar `packwiz refresh` localmente.
 
+### Capítulos adicionados — XNet e Integrated Dynamics
+- [x] Criado `f000000000000001.snbt` com 5 quests de XNet.
+- [x] Criado `f100000000000001.snbt` com 7 quests de Integrated Dynamics.
+- [x] IDs de blocos e itens confirmados no código-fonte das branches NeoForge 1.21 do XNet e Integrated Dynamics; namespaces conferidos nos registros de cada projeto.
+- [x] A montagem da Mango Star foi atualizada para exigir também as 26 quests adicionadas após a primeira integração, totalizando 61 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar os dois capítulos dentro do Minecraft/FTB Quests e confirmar os IDs contra os JARs exatos instalados.
+- [ ] Os capítulos novos ainda precisam entrar no `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD auditado, 9 entradas apontam para capítulos inexistentes e 11 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.

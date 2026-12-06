@@ -26,6 +26,8 @@ Capítulos atualmente reconstruídos:
 - Modern Industrialization
 - PneumaticCraft: Repressurized
 - Ender IO
+- XNet
+- Integrated Dynamics
 - Mango Star (projeto final; exige os cinco componentes e a conclusão das 35 quests dos capítulos de mods)
 
 ## Conquistas e segredos
