@@ -333,4 +333,52 @@
  task.F100000000000115.title: "Tenha uma Variable."
  task.F100000000000116.title: "Tenha uma Energy Battery."
 
+ chapter.F200000000000001.title: "RFTools Builder"
+ quest.F200000000000010.title: "Construção Automatizada"
+ quest.F200000000000010.quest_desc: ["Construa um Builder para automatizar a construção e remoção de estruturas."]
+ quest.F200000000000011.title: "Câmara Espacial"
+ quest.F200000000000011.quest_desc: ["Monte o controlador da Space Chamber para definir a área que será manipulada."]
+ quest.F200000000000012.title: "Cartão de Câmara"
+ quest.F200000000000012.quest_desc: ["Fabrique um Space Chamber Card para configurar e controlar sua estrutura."]
+ quest.F200000000000013.title: "Mineração em Larga Escala"
+ quest.F200000000000013.quest_desc: ["Crie um Shape Card de Quarry e prepare seu Builder para escavar áreas."]
+ quest.F200000000000014.title: "Colheita Avançada"
+ quest.F200000000000014.quest_desc: ["Fabrique a Super Harvesting Tool e conclua a introdução ao RFTools Builder."]
+ task.F200000000000110.title: "Tenha um Builder."
+ task.F200000000000111.title: "Tenha um Space Chamber Controller."
+ task.F200000000000112.title: "Tenha um Space Chamber Card."
+ task.F200000000000113.title: "Tenha um Shape Card de Quarry."
+ task.F200000000000114.title: "Tenha uma Super Harvesting Tool."
+
+ chapter.F300000000000001.title: "RFTools Power"
+ quest.F300000000000010.title: "Energia a Carvão"
+ quest.F300000000000010.quest_desc: ["Construa um Coal Generator para iniciar sua produção de energia."]
+ quest.F300000000000011.title: "Núcleo de Energia"
+ quest.F300000000000011.quest_desc: ["Fabrique um Power Core de nível 1 para avançar nos componentes de armazenamento."]
+ quest.F300000000000012.title: "Célula de Energia I"
+ quest.F300000000000012.quest_desc: ["Monte uma Power Cell de nível 1 para armazenar e distribuir energia."]
+ quest.F300000000000013.title: "Armazenamento Aprimorado"
+ quest.F300000000000013.quest_desc: ["Construa uma Power Cell de nível 2 e aumente a capacidade da sua rede."]
+ task.F300000000000110.title: "Tenha um Coal Generator."
+ task.F300000000000111.title: "Tenha um Power Core I."
+ task.F300000000000112.title: "Tenha uma Power Cell I."
+ task.F300000000000113.title: "Tenha uma Power Cell II."
+
+ chapter.F400000000000001.title: "RFTools Utility"
+ quest.F400000000000010.title: "Fabricação Programável"
+ quest.F400000000000010.quest_desc: ["Construa um Crafter de nível 1 para automatizar receitas."]
+ quest.F400000000000011.title: "Transmissor de Matéria"
+ quest.F400000000000011.quest_desc: ["Monte um Matter Transmitter para preparar sua infraestrutura de transporte."]
+ quest.F400000000000012.title: "Receptor de Matéria"
+ quest.F400000000000012.quest_desc: ["Construa um Matter Receiver para completar o par de transporte."]
+ quest.F400000000000013.title: "Destino Definido"
+ quest.F400000000000013.quest_desc: ["Fabrique um Dialing Device para selecionar e conectar destinos."]
+ quest.F400000000000014.title: "Reprodução Controlada"
+ quest.F400000000000014.quest_desc: ["Construa um Spawner do RFTools Utility e conclua esta etapa."]
+ task.F400000000000110.title: "Tenha um Crafter I."
+ task.F400000000000111.title: "Tenha um Matter Transmitter."
+ task.F400000000000112.title: "Tenha um Matter Receiver."
+ task.F400000000000113.title: "Tenha um Dialing Device."
+ task.F400000000000114.title: "Tenha um Spawner."
+
 }
