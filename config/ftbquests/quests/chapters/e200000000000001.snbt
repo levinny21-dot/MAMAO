@@ -89,32 +89,6 @@
     }
     {
       can_repeat: false
-      id: "E200000000000016"
-      optional: true
-      rewards: [
-        { id: "E200000000000228", item: { count: 12, id: "minecraft:diamond" }, type: "item" }
-        { id: "E200000000000229", item: { count: 32, id: "minecraft:gold_ingot" }, type: "item" }
-        { id: "E200000000000230", type: "xp", xp: 60 }
-      ]
-      tasks: [{ entity: "born_in_chaos_v1:fallen_chaos_knight" id: "E200000000000116" type: "kill" value: 1L }]
-      x: 0.0d
-      y: 6.0d
-    }
-    {
-      can_repeat: false
-      id: "E200000000000017"
-      optional: true
-      rewards: [
-        { id: "E200000000000231", item: { count: 16, id: "minecraft:diamond" }, type: "item" }
-        { id: "E200000000000232", item: { count: 16, id: "minecraft:emerald" }, type: "item" }
-        { id: "E200000000000233", type: "xp", xp: 80 }
-      ]
-      tasks: [{ entity: "born_in_chaos_v1:krampus" id: "E200000000000117" type: "kill" value: 1L }]
-      x: 3.0d
-      y: 6.0d
-    }
-    {
-      can_repeat: false
       id: "E200000000000018"
       optional: true
       rewards: [
