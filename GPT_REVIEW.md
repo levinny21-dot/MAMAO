@@ -44,6 +44,13 @@ Branch analisada: `main`.
 - [ ] Testar os três capítulos no Minecraft/FTB Quests e conferir os IDs contra os JARs exatos instalados.
 - [ ] Os três capítulos ainda precisam entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Extreme Reactors
+- [x] Criado `f500000000000001.snbt` com 6 quests encadeadas.
+- [x] Namespace `bigreactors` e IDs de Yellorium, reator e turbina confirmados no código-fonte da branch `1.21` do projeto oficial Extreme Reactors 2.
+- [x] Mango Star agora exige também as 6 quests de Extreme Reactors; total de 81 quests de mods e cinco quests de componentes.
+- [ ] Confirmar os IDs contra o JAR exato `ExtremeReactors2-1.21.1-2.4.28.jar` e testar o capítulo no jogo.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 18 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.

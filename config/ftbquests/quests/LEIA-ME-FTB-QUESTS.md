@@ -31,6 +31,7 @@ Capítulos atualmente reconstruídos:
 - RFTools Builder
 - RFTools Power
 - RFTools Utility
+- Extreme Reactors
 - Mango Star (projeto final; exige os cinco componentes e a conclusão das 35 quests dos capítulos de mods)
 
 ## Conquistas e segredos
