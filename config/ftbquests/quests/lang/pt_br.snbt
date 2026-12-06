@@ -206,4 +206,25 @@
  task.EB00000000000113.title: "Tenha um Importer."
  task.EB00000000000114.title: "Tenha um Autocrafter."
 
+ chapter.734C05EA66CBC5E2.title: "Mango Star"
+ quest.69C8789B850D482D.title: "Núcleo do Reator Estelar"
+ quest.69C8789B850D482D.quest_desc: ["O coração energético da Mango Star. Construa o núcleo e prepare-se para os próximos componentes."]
+ quest.33355242B44453B1.title: "Singularidade Quântica"
+ quest.33355242B44453B1.quest_desc: ["Comprima energia e matéria em uma singularidade quântica."]
+ quest.563104A571D6DA3B.title: "Matriz Autônoma"
+ quest.563104A571D6DA3B.quest_desc: ["Crie uma matriz capaz de coordenar a automação da estrela."]
+ quest.6BD3B4644B3B9D1A.title: "Fragmento do Vazio"
+ quest.6BD3B4644B3B9D1A.quest_desc: ["Extraia um fragmento das profundezas do vazio."]
+ quest.6ABDA458BAF4AA3F.title: "Estrela Morta"
+ quest.6ABDA458BAF4AA3F.quest_desc: ["Forje uma estrela morta, um dos componentes mais raros do projeto."]
+ quest.7B94EBACD404E256.title: "Projeto de Montagem"
+ quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes da Mango Star para receber o projeto de montagem."]
+ task.2902222222222221.title: "Tenha o Núcleo do Reator Estelar."
+ task.2902222222222222.title: "Tenha a Singularidade Quântica."
+ task.2902222222222223.title: "Tenha a Matriz Autônoma."
+ task.2902222222222224.title: "Tenha o Fragmento do Vazio."
+ task.2902222222222225.title: "Tenha a Estrela Morta."
+ quest.570222AE85F3EA42.title: "Mango Star"
+ quest.570222AE85F3EA42.quest_desc: ["Finalize a montagem e entregue a Mango Star. Este é o grande objetivo do modpack."]
+
 }

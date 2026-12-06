@@ -23,7 +23,7 @@ Capítulos atualmente reconstruídos:
 - Industrial Foregoing
 - Ad Astra
 - Refined Storage
-- Projeto final personalizado (em revisão para Mango Star)
+- Mango Star (projeto final; o bloqueio por conclusão de todos os mods será configurado ao terminar os capítulos)
 
 ## Conquistas e segredos
 - **A Idade da Pedra**: picareta de pedra; recompensa de 8 pães e 6 pontos de XP.
