@@ -1,0 +1,40 @@
+{
+ default_hide_dependency_lines: false
+ default_quest_shape: "circle"
+ filename: "f700000000000001"
+ group: "71E988C2D8F7E2AC"
+ icon: { id: "nuclearscience:geigercounter" }
+ id: "F700000000000001"
+ images: [ ]
+ order_index: 22
+ quest_links: [ ]
+ quests: [
+  { can_repeat: false dependencies: ["V100000000000029"] dependency_requirement: "all_completed" id: "F700000000000010" optional: false tasks: [{ id: "F700000000000110" type: "item" item: { id: "nuclearscience:geigercounter" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
+  { can_repeat: false dependencies: ["F700000000000010"] dependency_requirement: "all_completed" id: "F700000000000011" optional: false tasks: [
+    { id: "F700000000000111" type: "item" item: { id: "nuclearscience:hazmathelmet" count: 1 } consume_items: false }
+    { id: "F700000000000112" type: "item" item: { id: "nuclearscience:hazmatplate" count: 1 } consume_items: false }
+    { id: "F700000000000113" type: "item" item: { id: "nuclearscience:hazmatlegs" count: 1 } consume_items: false }
+    { id: "F700000000000114" type: "item" item: { id: "nuclearscience:hazmatboots" count: 1 } consume_items: false }
+  ] x: 4.0d y: 0.0d }
+  { can_repeat: false dependencies: ["F700000000000011"] dependency_requirement: "all_completed" id: "F700000000000012" optional: false tasks: [
+    { id: "F700000000000115" type: "item" item: { id: "nuclearscience:yellowcake" count: 1 } consume_items: false }
+    { id: "F700000000000116" type: "item" item: { id: "nuclearscience:fissiledust" count: 1 } consume_items: false }
+  ] x: 8.0d y: 0.0d }
+  { can_repeat: false dependencies: ["F700000000000012"] dependency_requirement: "all_completed" id: "F700000000000013" optional: false tasks: [
+    { id: "F700000000000117" type: "item" item: { id: "nuclearscience:gascentrifuge" count: 1 } consume_items: false }
+    { id: "F700000000000118" type: "item" item: { id: "nuclearscience:chemicalextractor" count: 1 } consume_items: false }
+  ] x: 12.0d y: 0.0d }
+  { can_repeat: false dependencies: ["F700000000000013"] dependency_requirement: "all_completed" id: "F700000000000014" optional: false tasks: [
+    { id: "F700000000000119" type: "item" item: { id: "nuclearscience:fissionreactorcore" count: 1 } consume_items: false }
+    { id: "F70000000000011A" type: "item" item: { id: "nuclearscience:fissioncontrolrod" count: 1 } consume_items: false }
+  ] x: 16.0d y: 0.0d }
+  { can_repeat: false dependencies: ["F700000000000014"] dependency_requirement: "all_completed" id: "F700000000000015" optional: false tasks: [
+    { id: "F70000000000011B" type: "item" item: { id: "nuclearscience:falloutscrubber" count: 1 } consume_items: false }
+    { id: "F70000000000011C" type: "item" item: { id: "nuclearscience:radioactiveprocessor" count: 1 } consume_items: false }
+  ] x: 20.0d y: 0.0d }
+  { can_repeat: false dependencies: ["F700000000000015"] dependency_requirement: "all_completed" id: "F700000000000016" optional: false tasks: [
+    { id: "F70000000000011D" type: "item" item: { id: "nuclearscience:radioisotopegenerator" count: 1 } consume_items: false }
+    { id: "F70000000000011E" type: "item" item: { id: "nuclearscience:turbine" count: 1 } consume_items: false }
+  ] x: 24.0d y: 0.0d }
+ ]
+}

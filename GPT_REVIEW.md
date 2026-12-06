@@ -58,6 +58,13 @@ Branch analisada: `main`.
 - [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `colossal_reactors-2.6.0.1.2-neoforge-1.21.1.jar`.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Nuclear Science
+- [x] Criado `f700000000000001.snbt` com 7 quests encadeadas.
+- [x] Namespace `nuclearscience` e IDs dos itens, máquinas e turbine conferidos nas classes `NuclearScienceItems`, `NuclearScienceBlocks` e `SubtypeNuclearMachine` da branch `1.21.1`.
+- [x] Mango Star agora exige também as 7 quests de Nuclear Science; total de 94 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `nuclearscience-1.21.1-0.9.4.jar`.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 19 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
