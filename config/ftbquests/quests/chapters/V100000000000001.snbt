@@ -22,5 +22,14 @@
   { can_repeat: false dependencies: ["V100000000000019"] dependency_requirement: "all_completed" id: "V10000000000001A" optional: false tasks: [{ id: "V10000000000011A" type: "item" item: { id: "minecraft:ender_pearl" count: 1 } consume_items: false }] x: 30.0d y: 0.0d }
   { can_repeat: false dependencies: ["V10000000000001A"] dependency_requirement: "all_completed" id: "V10000000000001B" optional: false tasks: [{ id: "V10000000000011B" type: "item" item: { id: "minecraft:ender_eye" count: 1 } consume_items: false }] x: 33.0d y: 0.0d }
   { can_repeat: false dependencies: ["V10000000000001B"] dependency_requirement: "all_completed" id: "V10000000000001C" optional: false tasks: [{ id: "V10000000000011C" type: "item" item: { id: "minecraft:elytra" count: 1 } consume_items: false }] x: 36.0d y: 0.0d }
+  { can_repeat: false id: "V100000000000020" optional: true rewards: [{ id: "V100000000000220" item: { count: 8 id: "minecraft:bread" } type: "item" } { id: "V100000000000221" type: "xp" xp: 6 }] tasks: [{ id: "V100000000000120" item: { count: 1 id: "minecraft:stone_pickaxe" } type: "item" }] x: 0.0d y: 4.0d }
+  { can_repeat: false id: "V100000000000021" optional: true tasks: [
+    { id: "V100000000000121" item: { count: 1 id: "minecraft:wooden_sword" } type: "item" }
+    { id: "V100000000000122" item: { count: 1 id: "minecraft:wooden_pickaxe" } type: "item" }
+    { id: "V100000000000123" item: { count: 1 id: "minecraft:wooden_axe" } type: "item" }
+    { id: "V100000000000124" item: { count: 1 id: "minecraft:wooden_shovel" } type: "item" }
+    { id: "V100000000000125" item: { count: 1 id: "minecraft:wooden_hoe" } type: "item" }
+  ] x: 4.0d y: 4.0d }
+  { can_repeat: false id: "V100000000000022" optional: true tasks: [{ id: "V100000000000126" item: { count: 1 id: "minecraft:netherite_hoe" } type: "item" }] x: 8.0d y: 4.0d }
  ]
 }

@@ -73,4 +73,42 @@
  chapter_group.71E988C2D8F7E2AC.title: "TECNOLOGIA"
  chapter_group.BA4774ABEF2D3DD0.title: "PROJETO FINAL"
  chapter_group.C1A7D3E9B52F6408.title: "MUNDO E EXPLORAÇÃO"
+ chapter.E400000000000001.title: "Chefes de Minecraft"
+ chapter.E500000000000001.title: "Deeper and Darker"
+ chapter.E600000000000001.title: "Draconic Evolution"
+ quest.V100000000000020.title: "A Idade da Pedra"
+ quest.V100000000000020.quest_desc: ["A primeira picareta de pedra merece uma recompensa. Receba 8 pães e 6 pontos de experiência."]
+ quest.V100000000000021.title: "Por que você fez isso?"
+ quest.V100000000000021.quest_desc: ["Você realmente fabricou as cinco ferramentas de madeira? Todas elas? Essa missão secreta é só para quem não tem medo de desperdiçar madeira."]
+ quest.V100000000000022.title: "Santa Enxada!!!"
+ quest.V100000000000022.quest_desc: ["Uma enxada de Netherite. Não há explicação lógica. Só respeito."]
+ task.V100000000000120.title: "Tenha uma picareta de pedra."
+ task.V100000000000121.title: "Tenha uma espada de madeira."
+ task.V100000000000122.title: "Tenha uma picareta de madeira."
+ task.V100000000000123.title: "Tenha um machado de madeira."
+ task.V100000000000124.title: "Tenha uma pá de madeira."
+ task.V100000000000125.title: "Tenha uma enxada de madeira."
+ task.V100000000000126.title: "Tenha uma enxada de Netherite."
+ quest.E400000000000010.title: "O Silêncio das Profundezas"
+ quest.E400000000000010.quest_desc: ["Derrote o Warden. Recompensa especial por encarar uma das ameaças mais perigosas do mundo."]
+ quest.E400000000000011.title: "O Wither"
+ quest.E400000000000011.quest_desc: ["Convoque e derrote o Wither. Prepare uma arena antes da batalha."]
+ quest.E400000000000012.title: "O Dragão do Fim"
+ quest.E400000000000012.quest_desc: ["Derrote o Ender Dragon e conquiste o portal de saída."]
+ quest.E400000000000013.title: "Guardião do Monumento"
+ quest.E400000000000013.quest_desc: ["Derrote um Elder Guardian em um monumento oceânico."]
+ task.E400000000000110.title: "Derrote o Warden."
+ task.E400000000000111.title: "Derrote o Wither."
+ task.E400000000000112.title: "Derrote o Ender Dragon."
+ task.E400000000000113.title: "Derrote um Elder Guardian."
+ quest.E500000000000010.title: "A Criatura Despedaçada"
+ quest.E500000000000010.quest_desc: ["Encontre e derrote o Shattered nas profundezas do Deeper and Darker."]
+ quest.E500000000000011.title: "Centípede Sculk"
+ quest.E500000000000011.quest_desc: ["Enfrente o Sculk Centipede e sobreviva ao perigo do mundo profundo."]
+ task.E500000000000110.title: "Derrote o Shattered."
+ task.E500000000000111.title: "Derrote o Sculk Centipede."
+ quest.E600000000000010.title: "Guardião Dracônico"
+ quest.E600000000000010.quest_desc: ["Derrote o Draconic Guardian. Este é um dos maiores desafios da progressão dracônica."]
+ task.E600000000000110.title: "Derrote o Draconic Guardian."
+
 }
