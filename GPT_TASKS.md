@@ -99,6 +99,9 @@ Atualizações diretas do usuário (2026-12-06): o participante Grok é Caio; ne
 - **Publicação:** trabalhar em branch/fluxo seguro, preservar mudanças concorrentes e registrar o SHA de cada commit. Não substituir os arquivos de revisão do ChatGPT ou auditoria do Grok.
 
 ### Estado desta execução
-- **VERIFICADO:** o índice foi sincronizado por `packwiz refresh`; 30/30 capítulos indexados, 359 hashes conferidos e `packwiz list` aprovado. O índice final foi produzido a partir dos blobs Git canônicos para evitar hashes dependentes do `core.autocrlf=true`.
-- **VERIFICADO:** a auditoria estática FTB/KubeJS e os bloqueios de JAR/runtime/Minecraft estão descritos em `COPILOT_REPORT.md`. Nenhum capítulo ou funcionalidade foi adicionado.
+- **VERIFICADO:** o `main` remoto mais recente foi integrado por merge normal `649f2f000b19e647922eadca7c1ee139c047d92e`, preservando os commits e a revisão do GPT.
+- **VERIFICADO:** `pack.toml` agora usa o nome Mango; o índice foi regenerado via Packwiz, mantendo 359 entradas e 30/30 capítulos, sem entradas ou capítulos removidos; hashes conferidos e `packwiz list` aprovado.
+- **VERIFICADO:** totais do guia FTB Quests corrigidos de 35/10 para 140/27 após recontagem; a URL do README usa o nome canônico do repositório.
+- **VERIFICADO:** a pasta `config/ftbquests/quests` e os 30 capítulos foram preservados; nenhuma exclusão/substituição de arquivos ou capítulos, nenhum mod/capítulo novo ou funcionalidade.
+- **VERIFICADO:** a auditoria estática FTB/KubeJS e os bloqueios de JAR/runtime/Minecraft estão descritos em `COPILOT_REPORT.md`.
 - **PENDENTE/BLOQUEANTE:** não declarar instalável ou testado até conferir JARs exatos e validar em instância limpa do Minecraft. Nenhuma revisão nova de Grok será solicitada nesta etapa.

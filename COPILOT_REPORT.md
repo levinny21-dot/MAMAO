@@ -197,3 +197,25 @@ Use este arquivo para registrar o trabalho realizado pelo GitHub Copilot e permi
 - Alterações de gameplay: nenhuma.
 - Aprovação de ChatGPT/Grok para a resposta ou candidata: não atribuída.
 - Versão candidata: preparo documental/estático avançou, mas não pode ser declarada instalável ou testada até os bloqueios acima serem resolvidos.
+
+## Integração da candidata com o main — 2026-12-06
+
+### Topologia e merge
+- Branch de trabalho: `levinny21-dot-grok-audit-response`.
+- HEAD da candidata antes da integração: `047148c3da623d840efaf805cd5c5334f8e6acec`.
+- `origin/main` após `git fetch origin`: `aaeaa5cb595550a1db23104c5443e218f2181b59`.
+- Base comum verificada: `05550592933e91147aadf6a79ea21b8ac465f6ea`; cada lado tinha dois commits exclusivos.
+- **VERIFICADO:** merge normal criado em `649f2f000b19e647922eadca7c1ee139c047d92e`, com pais `047148c3da623d840efaf805cd5c5334f8e6acec` e `aaeaa5cb595550a1db23104c5443e218f2181b59`. Sem reset, rebase ou force push.
+- A alteração concorrente de `GPT_TASKS.md` foi consolidada preservando os estados e a prioridade dos dois lados. A revisão independente adicionada pelo GPT em `GPT_REVIEW.md` foi integrada sem edição; `GROK_AUDIT.md` não foi alterado nem houve nova solicitação ao Grok.
+
+### Packwiz e documentação
+- **VERIFICADO:** `pack.toml` agora declara `name = "Mango"` (antes `MAMAO`).
+- **VERIFICADO:** o README usa o nome canônico `levinny21-dot/MANGO` nas URLs do installer e de Issues. O status permanece “Em desenvolvimento”; não afirma que o pacote foi testado.
+- **VERIFICADO:** o guia `config/ftbquests/quests/LEIA-ME-FTB-QUESTS.md` agora informa 140 quests em 27 capítulos de mods, em vez dos totais antigos de 35 e 10.
+- **VERIFICADO:** `packwiz refresh` foi executado após as mudanças. O índice manteve 359 entradas e não adicionou/removeu entradas; foram atualizados apenas os hashes de `README.md` e do guia FTB Quests. A geração final usou blobs Git canônicos numa cópia temporária por causa de `core.autocrlf=true`; hashes não foram editados manualmente.
+- **VERIFICADO:** os hashes das 359 entradas e o hash do `index.toml` em `pack.toml` conferem; `packwiz list` passou. Permanecem 30/30 capítulos indexados.
+- **VERIFICADO:** nenhum arquivo ou capítulo em `config/ftbquests/quests` foi removido ou substituído; nenhuma funcionalidade, capítulo ou mod foi acrescentado.
+
+### Limites
+- **NÃO VERIFICADO:** IDs externos de itens/blocos contra os JARs exatos; somente `cc-tweaked-1.21.1-forge-1.121.0.jar` está presente em `mods/`.
+- **PENDENTE/BLOQUEANTE:** não foi disponibilizada instância Minecraft limpa para testar instalação, SNBT, receitas KubeJS ou dependências dentro do jogo. A candidata não é declarada instalável/testada; a validação Minecraft permanece com o usuário.

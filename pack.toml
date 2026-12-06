@@ -1,4 +1,4 @@
-name = "MAMAO"
+name = "Mango"
 author = "Levypesc"
 version = "0.1"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a5cb74b6e08daa217634cbd361bab9e0cbc272e0736e010e6fd0d5e4bf0b203c"
+hash = "abe6e35e5af781d9e6733f599ee665c7acc22d6440a3fa627742a6d333457813"
 
 [versions]
 minecraft = "1.21.1"

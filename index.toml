@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "fb998f0fcf47f0d11ddcdb5c2ccf299e317fd0e96635ce68ad3e3b01428ae0d1"
+hash = "5a539c2a71631cf7c716f30558f29f78e3a60097ea1a606f5ec760f767ea7e45"
 
 [[files]]
 file = "config/barista/Info.txt"
@@ -18,7 +18,7 @@ hash = "4ad6ee23ead4c6c0be4da8abb7081c79c320ee4184d5e509fabcbab1047cfefa"
 
 [[files]]
 file = "config/ftbquests/quests/LEIA-ME-FTB-QUESTS.md"
-hash = "468a809e7cc02610214a9c99981390db52a8365b3ba55c785beccb1400da41ca"
+hash = "1c4bdbedc6dc8d0e1fd839253743cea6f09d56c66a36c95c228ebff32de9f3f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
