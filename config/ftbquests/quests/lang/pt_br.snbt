@@ -220,4 +220,72 @@
 	task.FC42DA8059EA40F8.title: "Explorei o End."
 	task.FC9E84F4847D61A8.title: "Explorei uma cadeia de máquinas do Modern Industrialization."
 	task.FE8B49CD0B4A3D7F.title: "Confirme que sua infraestrutura de energia está funcional."
+
+  chapter.E100000000000001.title: "Progressão Industrial"
+  chapter.E200000000000001.title: "Desafios e Chefes"
+  chapter_group.71E988C2D8F7E2AC.title: "TECNOLOGIA"
+  chapter_group.C1A7D3E9B52F6408.title: "OUTROS"
+  quest.E100000000000010.title: "Liga Infundida"
+  quest.E100000000000010.quest_desc: ["Fabrique quatro Ligas Infundidas. Esta liga é a base da cadeia de fabricação tecnológica do MAMAO."]
+  quest.E100000000000011.title: "Núcleo de Máquina"
+  quest.E100000000000011.quest_desc: ["Construa o primeiro núcleo de máquina do Oritech para iniciar a montagem industrial."]
+  quest.E100000000000012.title: "Montagem Industrial"
+  quest.E100000000000012.quest_desc: ["Fabrique um Assembler do Oritech. A partir daqui, sua linha de produção começa a ganhar forma."]
+  quest.E100000000000013.title: "Unidade de Processamento"
+  quest.E100000000000013.quest_desc: ["Produza uma unidade de processamento para avançar para componentes eletrônicos mais complexos."]
+  quest.E100000000000014.title: "Forja Atômica"
+  quest.E100000000000014.quest_desc: ["Construa a Forja Atômica do Oritech. Ela representa um salto importante na infraestrutura industrial."]
+  quest.E100000000000015.title: "Controlador da Rede ME"
+  quest.E100000000000015.quest_desc: ["Monte o controlador do Applied Energistics 2 e estabeleça o núcleo da sua rede de armazenamento."]
+  quest.E100000000000016.title: "Montagem Molecular"
+  quest.E100000000000016.quest_desc: ["Fabrique uma Molecular Assembler para começar a automatizar receitas pela rede ME."]
+  quest.E100000000000017.title: "Singularidade de Dados"
+  quest.E100000000000017.quest_desc: ["Produza uma Singularidade do AE2. A cadeia tecnológica básica está concluída."]
+  quest.E200000000000010.title: "O Silêncio das Profundezas"
+  quest.E200000000000010.quest_desc: ["Derrote o Warden em uma Cidade Ancestral. A recompensa é alta porque essa luta exige preparo e coragem."]
+  quest.E200000000000011.title: "O Wither"
+  quest.E200000000000011.quest_desc: ["Convoque e derrote o Wither. Prepare uma arena segura antes de iniciar a batalha."]
+  quest.E200000000000012.title: "O Dragão do Fim"
+  quest.E200000000000012.quest_desc: ["Derrote o Ender Dragon e conquiste o portal de saída do End."]
+  quest.E200000000000013.title: "A Criatura Despedaçada"
+  quest.E200000000000013.quest_desc: ["Encontre e derrote o Shattered nas profundezas do Deeper and Darker."]
+  quest.E200000000000014.title: "Centípede Sculk"
+  quest.E200000000000014.quest_desc: ["Enfrente o Sculk Centipede e sobreviva ao perigo do mundo profundo."]
+  quest.E200000000000015.title: "Guardião Dracônico"
+  quest.E200000000000015.quest_desc: ["Derrote o Draconic Guardian. Este é um dos maiores desafios tecnológicos do modpack."]
+  quest.E200000000000016.title: "Cavaleiro do Caos"
+  quest.E200000000000016.quest_desc: ["Localize e derrote o Fallen Chaos Knight, uma ameaça poderosa do Born in Chaos."]
+  quest.E200000000000017.title: "Krampus"
+  quest.E200000000000017.quest_desc: ["Encontre e derrote Krampus, uma das criaturas mais perigosas do Born in Chaos."]
+  quest.E200000000000018.title: "Guardião Ancião"
+  quest.E200000000000018.quest_desc: ["Derrote um Elder Guardian em um monumento oceânico."]
+  task.E100000000000110.title: "Tenha quatro Ligas Infundidas no inventário."
+  task.E100000000000111.title: "Tenha um Núcleo de Máquina I no inventário."
+  task.E100000000000112.title: "Tenha um Assembler do Oritech no inventário."
+  task.E100000000000113.title: "Tenha uma Unidade de Processamento no inventário."
+  task.E100000000000114.title: "Tenha uma Forja Atômica no inventário."
+  task.E100000000000115.title: "Tenha um Controlador ME no inventário."
+  task.E100000000000116.title: "Tenha uma Molecular Assembler no inventário."
+  task.E100000000000117.title: "Tenha uma Singularidade do AE2 no inventário."
+  task.E200000000000110.title: "Derrote o Warden."
+  task.E200000000000111.title: "Derrote o Wither."
+  task.E200000000000112.title: "Derrote o Ender Dragon."
+  task.E200000000000113.title: "Derrote o Shattered."
+  task.E200000000000114.title: "Derrote o Sculk Centipede."
+  task.E200000000000115.title: "Derrote o Draconic Guardian."
+  task.E200000000000116.title: "Derrote o Fallen Chaos Knight."
+  task.E200000000000117.title: "Derrote Krampus."
+  task.E200000000000118.title: "Derrote um Elder Guardian."
+  quest.69C8789B850D482D.quest_desc: ["Fabrique o Núcleo do Reator Estelar com os componentes industriais do Oritech."]
+  quest.33355242B44453B1.quest_desc: ["Monte uma Singularidade Quântica usando os componentes do AE2 e materiais dracônicos."]
+  quest.563104A571D6DA3B.quest_desc: ["Construa a Matriz Autônoma combinando processamento industrial e automação do AE2."]
+  quest.6BD3B4644B3B9D1A.quest_desc: ["Crie um Fragmento do Vazio com materiais encontrados nas profundezas e energia concentrada."]
+  quest.6ABDA458BAF4AA3F.quest_desc: ["Depois da Auditoria Universal, fabrique a Estrela Morta: o último componente necessário para a Tech Star."]
+  quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes fabricados e conclua esta etapa para receber o projeto da Tech Star. A receita final exige os cinco componentes e este projeto."]
+  quest.570222AE85F3EA42.quest_desc: ["Fabrique a Tech Star usando os cinco componentes e o projeto final. A tarefa apenas registra a conquista: o item não será consumido."]
+  task.3C26D71B1B6CB3B3.title: "Tenha o Núcleo do Reator Estelar no inventário."
+  task.384C2E4608AD84E9.title: "Tenha a Singularidade Quântica no inventário."
+  task.155147F3A19843F7.title: "Tenha a Matriz Autônoma no inventário."
+  task.15100B86ECBD7806.title: "Tenha o Fragmento do Vazio no inventário."
+  task.200202134B98B4FB.title: "Tenha a Estrela Morta no inventário."
 }
