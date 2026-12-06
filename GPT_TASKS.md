@@ -1,20 +1,26 @@
 # Mango — fila de trabalho compartilhada
 
-Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status somente depois de verificar o resultado no repositório.
+Este arquivo é a fila comum entre ChatGPT, GitHub Copilot e Grok. Atualize o status somente depois de verificar o resultado no repositório.
 
 ## Regras de trabalho
 - Leia primeiro `GPT_MANGO_CONTEXT.txt`.
 - Confira o HEAD de `main` antes de editar.
 - Não sobrescreva alterações recentes do outro assistente.
+- Use os papéis acordados pelo usuário: Copilot implementa, ChatGPT desenha progressão/solução e Grok audita; o usuário pode reatribuir por tarefa. Defina um responsável e um revisor diferente para cada alteração.
+- Registre escopo, caminhos, IDs exatos de quests (quando aplicável), revisão-base (SHA), dependências e critério de aceite.
 - Não invente IDs de itens, entidades, advancements ou quests existentes.
 - Diferencie claramente **verificado**, **não verificado** e **pendente**.
 - Não declare uma tarefa concluída só porque o arquivo foi editado; valide referências, traduções e estrutura.
+- Preserve alterações alheias. Se houver conflito no mesmo trecho, pare e documente antes de resolver.
 - Toda alteração de gameplay deve respeitar as regras do contexto do projeto.
+- Nenhum commit, push ou merge é presumido; siga a autorização explícita e o fluxo definido pelo usuário.
+- `GPT_REVIEW.md` pertence às revisões do ChatGPT; `GROK_AUDIT.md` pertence às auditorias do Grok. Preserve ambos e responda em seção própria.
 
 ## Fila atual
 
 ### Correções e integridade
 - [x] Criar contexto compartilhado e protocolo de colaboração.
+- [ ] Revisão cruzada: ChatGPT e Grok revisar o protocolo multiassistente atualizado em `GPT_MANGO_CONTEXT.txt`, `GPT_TASKS.md` e `COPILOT_REPORT.md`; registrar respostas nos arquivos próprios (`GPT_REVIEW.md` e `GROK_AUDIT.md`) sem sobrescrever o histórico.
 - [x] Corrigir chaves duplicadas e antigas na tradução da jornada Vanilla.
 - [x] Completar as traduções das tarefas de componentes da Mango Star.
 - [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff. Atenção: a auditoria atual encontrou 9 entradas obsoletas e 28 capítulos atuais ausentes.
