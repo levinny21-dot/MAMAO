@@ -31,9 +31,6 @@
 		"Explore as máquinas, os processos e as cadeias de produção do Modern Industrialization. Consulte o JEI para identificar os insumos e os resultados."
 	]
 	quest.3034F8C84C956121.title: "Modern Industrialization"
-	quest.33355242B44453B1.quest_desc: [
-		"Projete um núcleo de reator compacto capaz de concentrar energia em escala estelar. Escolha livremente os sistemas de geração disponíveis no modpack."
-	]
 	quest.33355242B44453B1.title: "Projeto: Núcleo do Reator Estelar"
 	quest.37D5C7DF9DF0A04E.quest_desc: [
 		"Para cada item elegível, documente a fonte, as máquinas, os insumos e o destino do produto."
@@ -63,9 +60,6 @@
 		"Prepare equipamentos e suprimentos e explore os recursos e estruturas do Nether."
 	]
 	quest.55FC6BF2BAD211A9.title: "Expedição ao Nether"
-	quest.570222AE85F3EA42.quest_desc: [
-		"Fabrique a Tech Star usando a receita exclusiva do projeto. Esta missão apenas celebra a conquista: o item é seu e não será consumido ao entregar a tarefa."
-	]
 	quest.570222AE85F3EA42.title: "Tech Star"
 	quest.5D71FEE3357CCE22.quest_desc: [
 		"Separe os itens em fabricáveis, renováveis, obtidos por exploração, únicos, criativos/técnicos ou sem método de produção repetível."
@@ -79,9 +73,6 @@
 		"Explore ExtendedAE, AdvancedAE e os complementos instalados para ampliar a capacidade da rede."
 	]
 	quest.6B91EFBF24A34527.title: "Expanda o AE2"
-	quest.6BD3B4644B3B9D1A.quest_desc: [
-		"Explore as fontes de materiais do mundo e obtenha um fragmento raro do Vazio. Registre sua descoberta e prepare o material para o projeto final."
-	]
 	quest.6BD3B4644B3B9D1A.title: "Projeto: Fragmento do Vazio"
 	quest.6BD5441A1F37D5CC.quest_desc: [
 		"Descubra biomas, estruturas e recursos do mundo. Use os mapas e bússolas disponíveis para registrar locais importantes."
@@ -91,9 +82,6 @@
 		"Conheça conduítes, máquinas e soluções logísticas do Ender IO."
 	]
 	quest.7AFDE2B762E8D57B.title: "Ender IO"
-	quest.7B94EBACD404E256.quest_desc: [
-		"Este é o grande projeto opcional. Reúna os cinco artefatos: Singularidade Quântica, Núcleo do Reator Estelar, Matriz Autônoma, Fragmento do Vazio e Estrela Morta. Ao concluir, você receberá o projeto físico da Tech Star."
-	]
 	quest.7B94EBACD404E256.title: "Projeto: Tech Star"
 	quest.804C4FA49FF3AD0E.quest_desc: [
 		"Explore sistemas de pressão, drones e automação pneumática."
@@ -270,15 +258,15 @@
   task.E200000000000115.title: "Derrote o Draconic Guardian."
   task.E200000000000118.title: "Derrote um Elder Guardian."
   quest.69C8789B850D482D.quest_desc: ["Fabrique o Núcleo do Reator Estelar com os componentes industriais do Oritech."]
-  quest.33355242B44453B1.quest_desc: ["Monte uma Singularidade Quântica usando os componentes do AE2 e materiais dracônicos."]
   quest.563104A571D6DA3B.quest_desc: ["Construa a Matriz Autônoma combinando processamento industrial e automação do AE2."]
-  quest.6BD3B4644B3B9D1A.quest_desc: ["Crie um Fragmento do Vazio com materiais encontrados nas profundezas e energia concentrada."]
   quest.6ABDA458BAF4AA3F.quest_desc: ["Depois da Auditoria Universal, fabrique a Estrela Morta: o último componente necessário para a Tech Star."]
-  quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes fabricados e conclua esta etapa para receber o projeto da Tech Star. A receita final exige os cinco componentes e este projeto."]
-  quest.570222AE85F3EA42.quest_desc: ["Fabrique a Tech Star usando os cinco componentes e o projeto final. A tarefa apenas registra a conquista: o item não será consumido."]
   task.3C26D71B1B6CB3B3.title: "Tenha o Núcleo do Reator Estelar no inventário."
   task.384C2E4608AD84E9.title: "Tenha a Singularidade Quântica no inventário."
   task.155147F3A19843F7.title: "Tenha a Matriz Autônoma no inventário."
   task.15100B86ECBD7806.title: "Tenha o Fragmento do Vazio no inventário."
   task.200202134B98B4FB.title: "Tenha a Estrela Morta no inventário."
+  quest.33355242B44453B1.quest_desc: ["Monte uma Singularidade Quântica usando os componentes do AE2 e materiais dracônicos."]
+  quest.570222AE85F3EA42.quest_desc: ["Fabrique a Tech Star usando os cinco componentes e o projeto final. A tarefa apenas registra a conquista: o item não será consumido."]
+  quest.6BD3B4644B3B9D1A.quest_desc: ["Crie um Fragmento do Vazio com materiais encontrados nas profundezas e energia concentrada."]
+  quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes fabricados e conclua esta etapa para receber o projeto da Tech Star. A receita final exige os cinco componentes e este projeto."]
 }
