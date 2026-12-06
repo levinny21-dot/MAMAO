@@ -219,11 +219,11 @@
  quest.6ABDA458BAF4AA3F.quest_desc: ["Forje uma estrela morta, um dos componentes mais raros do projeto."]
  quest.7B94EBACD404E256.title: "Projeto de Montagem"
  quest.7B94EBACD404E256.quest_desc: ["Reúna os cinco componentes da Mango Star para receber o projeto de montagem."]
- task.2902222222222221.title: "Tenha o Núcleo do Reator Estelar."
- task.2902222222222222.title: "Tenha a Singularidade Quântica."
- task.2902222222222223.title: "Tenha a Matriz Autônoma."
- task.2902222222222224.title: "Tenha o Fragmento do Vazio."
- task.2902222222222225.title: "Tenha a Estrela Morta."
+ task.290EE4587CDDE161.title: "Tenha o Núcleo do Reator Estelar."
+ task.290EE4587CDDE162.title: "Tenha a Singularidade Quântica."
+ task.290EE4587CDDE163.title: "Tenha a Matriz Autônoma."
+ task.290EE4587CDDE164.title: "Tenha o Fragmento do Vazio."
+ task.290EE4587CDDE165.title: "Tenha a Estrela Morta."
  quest.570222AE85F3EA42.title: "Mango Star"
  quest.570222AE85F3EA42.quest_desc: ["Finalize a montagem e entregue a Mango Star. Este é o grande objetivo do modpack."]
 
