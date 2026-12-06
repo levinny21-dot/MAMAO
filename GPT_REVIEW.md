@@ -12,9 +12,11 @@ Branch analisada: `main`.
 - [x] Eliminada a duplicidade de `task.V10000000000012C`; agora ela descreve apenas a tarefa de encontrar a Fortaleza.
 - [x] Adicionadas as seis traduções ausentes das tasks de componentes e da Mango Star no capítulo final.
 
+### Correção adicional
+- [x] A quest de montagem da Mango Star (`7B94EBACD404E256`) agora depende das 35 quests dos dez capítulos de mods atuais, além das cinco quests dos componentes. A quest final da estrela continua dependente da montagem.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD auditado, 9 entradas apontam para capítulos inexistentes e 11 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff.
-- Mango Star: o capítulo contém 7 quests, mas a quest final não depende da conclusão das quests dos capítulos de mods. A condição definida pelo usuário ainda não foi implementada.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
 - IDs de itens e entidades dos capítulos de mods ainda precisam ser confirmados contra os arquivos/registries das versões instaladas.
 - Sintaxe e comportamento de dependências cross-chapter ainda precisam ser testados em jogo.

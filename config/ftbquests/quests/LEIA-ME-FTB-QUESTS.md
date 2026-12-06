@@ -24,7 +24,7 @@ Capítulos atualmente reconstruídos:
 - Ad Astra
 - Refined Storage
 - Modern Industrialization
-- Mango Star (projeto final; o bloqueio por conclusão de todos os mods será configurado ao terminar os capítulos)
+- Mango Star (projeto final; exige os cinco componentes e a conclusão das 35 quests dos capítulos de mods)
 
 ## Conquistas e segredos
 - **A Idade da Pedra**: picareta de pedra; recompensa de 8 pães e 6 pontos de XP.
@@ -37,7 +37,7 @@ Capítulos atualmente reconstruídos:
 - As quests orientam a progressão; não bloqueiam receitas, máquinas, mods ou dimensões.
 - Os itens das tarefas não são consumidos.
 - Capítulos dos mods só são liberados após a conclusão da jornada Vanilla.
-- A Mango Star ainda não exige todos os capítulos dos mods; essa condição será adicionada quando a reconstrução de todos os capítulos estiver concluída e conferida.
+- A quest de montagem da Mango Star exige os cinco componentes personalizados e a conclusão das 35 quests dos dez capítulos de mods atualmente cadastrados. A jornada Vanilla não é requisito adicional para essa etapa, pois ela já libera os capítulos dos mods.
 
 ## Tradução
 Edite `config/ftbquests/quests/lang/pt_br.snbt`. Preserve os IDs das chaves.

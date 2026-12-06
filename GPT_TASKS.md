@@ -26,8 +26,8 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [ ] Revisar a sequência Nether, Bastion, detritos ancestrais, Fortaleza, End e cidades do End.
 - [ ] Validar todos os IDs de itens, entidades, dimensões e estruturas usados nas tarefas.
 - [ ] Completar os capítulos dos mods que realmente possuem progressão relevante, mantendo um capítulo por mod.
-- [ ] Fazer a Mango Star depender de todas as quests obrigatórias dos capítulos de mods, sem incluir Vanilla como requisito.
-- [ ] Conferir se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
+- [x] Fazer a Mango Star depender das 35 quests dos dez capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
+- [ ] Conferir em jogo se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
 
 ### Auditoria final
 - [ ] Sem IDs duplicados de quests, tasks ou rewards.
