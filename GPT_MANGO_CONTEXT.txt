@@ -1,0 +1,34 @@
+GPT / CHATGPT — CONTEXTO DO PROJETO MANGO
+
+Repositório: https://github.com/levinny21-dot/MANGO
+Projeto final: Mango Star
+Ambiente-alvo: Minecraft 1.21.1 com NeoForge
+Gerenciador: Packwiz
+Progressão: FTB Quests
+Conteúdo/script: KubeJS
+
+INSTRUÇÕES PARA ASSISTENTES GPT
+Ao trabalhar neste repositório, consulte este arquivo como contexto de projeto e confira o estado atual dos arquivos antes de concluir. Ele registra as decisões do usuário, não substitui pedidos mais recentes nem autoriza alterações por conta própria. Se não for possível confirmar um dado, diga “NÃO VERIFICADO”. Nunca invente IDs de itens, entidades, advancements ou quests.
+
+REGRAS DE PROGRESSÃO DEFINIDAS PELO USUÁRIO
+1. A progressão inicial deve ser Minecraft Vanilla, do primeiro tronco até a Elytra.
+2. Cada mod com progressão relevante deve possuir capítulo próprio.
+3. Não misturar quests de mods diferentes.
+4. Depois de concluir Vanilla, os mods podem ser desenvolvidos em qualquer ordem.
+5. Cada mod pode ter dependências internas.
+6. Não bloquear receitas nem conteúdo dos mods.
+7. Usar tarefas verificáveis; evitar checkmarks genéricos.
+8. A Mango Star deve exigir a conclusão de todas as quests dos mods.
+9. Todo o conteúdo apresentado ao jogador deve estar em português brasileiro.
+10. Não inventar IDs: confirmar nos arquivos do modpack, nos registros do jogo ou em fonte confiável.
+
+ORGANIZAÇÃO CONHECIDA
+- FTB Quests: config/ftbquests/quests/ (SNBT, capítulos, grupos, dados e traduções).
+- KubeJS: kubejs/server_scripts/, kubejs/startup_scripts/, kubejs/data/ e kubejs/assets/.
+- Mods Packwiz: mods/*.pw.toml; lista e integridade do pacote: index.toml e pack.toml.
+
+ESCOPO DE AUDITORIA PEDIDO PELO USUÁRIO
+Auditar capítulos/grupos, quantidade de quests, quests sem nome, dependências quebradas, IDs de itens, mistura de mods, tarefas genéricas, jornada Vanilla, Mango Star, mods sem capítulo e compatibilidade SNBT/KubeJS. Para cada problema, apontar arquivo e ID quando possível. Não alterar outros arquivos, não apagar conteúdo, não criar commits e não fazer push sem autorização explícita. A publicação deste arquivo de contexto foi solicitada explicitamente pelo usuário.
+
+NOTA SOBRE LEITURA PELO CHATGPT
+O arquivo fica no repositório para servir de referência quando um assistente tiver acesso ao GitHub. Isso não garante que todo chat externo o leia automaticamente; se necessário, peça ao ChatGPT para abrir GPT_MANGO_CONTEXT.txt no repositório.
