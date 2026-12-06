@@ -12,7 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			can_repeat: true
+			can_repeat: false
 			id: "69C8789B850D482D"
 			optional: true
 			rewards: [
@@ -31,14 +31,16 @@
 				}
 			]
 			tasks: [{
+				consume_items: false
 				id: "3C26D71B1B6CB3B3"
-				type: "checkmark"
+				item: { count: 1, id: "kubejs:stellar_reactor_core" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			can_repeat: true
+			can_repeat: false
 			id: "33355242B44453B1"
 			optional: true
 			rewards: [
@@ -57,14 +59,16 @@
 				}
 			]
 			tasks: [{
+				consume_items: false
 				id: "384C2E4608AD84E9"
-				type: "checkmark"
+				item: { count: 1, id: "kubejs:quantum_singularity" }
+				type: "item"
 			}]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			can_repeat: true
+			can_repeat: false
 			id: "563104A571D6DA3B"
 			optional: true
 			rewards: [
@@ -83,14 +87,16 @@
 				}
 			]
 			tasks: [{
+				consume_items: false
 				id: "155147F3A19843F7"
-				type: "checkmark"
+				item: { count: 1, id: "kubejs:autonomous_matrix" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
-			can_repeat: true
+			can_repeat: false
 			id: "6BD3B4644B3B9D1A"
 			optional: true
 			rewards: [
@@ -109,14 +115,16 @@
 				}
 			]
 			tasks: [{
+				consume_items: false
 				id: "15100B86ECBD7806"
-				type: "checkmark"
+				item: { count: 1, id: "kubejs:void_fragment" }
+				type: "item"
 			}]
 			x: 4.0d
 			y: 2.0d
 		}
 		{
-			can_repeat: true
+			can_repeat: false
 			dependencies: ["201DC6C0DB652E80"]
 			id: "6ABDA458BAF4AA3F"
 			optional: true
@@ -136,8 +144,10 @@
 				}
 			]
 			tasks: [{
+				consume_items: false
 				id: "200202134B98B4FB"
-				type: "checkmark"
+				item: { count: 1, id: "kubejs:dead_star" }
+				type: "item"
 			}]
 			x: 0.0d
 			y: 5.0d
