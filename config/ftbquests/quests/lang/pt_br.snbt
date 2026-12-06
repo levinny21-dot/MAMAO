@@ -2,6 +2,8 @@
  chapter.V100000000000001.title: "Minecraft: Do Zero à Elytra"
  chapter.E100000000000001.title: "Oritech"
  chapter.E300000000000001.title: "Applied Energistics 2"
+ chapter.A310000000000001.title: "AdvancedAE"
+ chapter.A320000000000001.title: "Applied Flux"
 
  quest.V100000000000010.title: "O Primeiro Tronco"
  quest.V100000000000010.quest_desc: ["Tudo começa com madeira. Quebre um tronco e prepare-se para construir suas primeiras ferramentas."]
@@ -52,14 +54,85 @@
  task.E100000000000114.title: "Tenha uma Forja Atômica."
 
  quest.E300000000000010.title: "O Cérebro da Rede"
- quest.E300000000000010.quest_desc: ["Construa o Controlador ME, o centro de uma rede Applied Energistics 2."]
+ quest.E300000000000010.quest_desc: ["Estabeleça o núcleo da rede ME: o Controlador coordena os dispositivos e a comunicação."]
+ quest.E300000000000013.title: "Circuitos de processamento"
+ quest.E300000000000013.quest_desc: ["Monte processadores Lógicos e de Cálculo: eles dão forma aos dados usados pelos dispositivos AE2."]
+ quest.E300000000000014.title: "Fluix e energia"
+ quest.E300000000000014.quest_desc: ["Prepare cristais de Fluix e uma célula de energia para alimentar a rede e suas operações."]
+ quest.E300000000000015.title: "Caminhos de cabo"
+ quest.E300000000000015.quest_desc: ["Amplie a transferência com cabos de vidro e cabos cobertos para interligar os dispositivos."]
+ quest.E300000000000016.title: "Armazenamento e acesso"
+ quest.E300000000000016.quest_desc: ["Combine um terminal ME e uma célula de armazenamento para consultar os itens da rede."]
+ quest.E300000000000017.title: "Padrões de automação"
+ quest.E300000000000017.quest_desc: ["Prepare padrões em branco e um provedor de padrões; eles conectam receitas às tarefas de criação da rede."]
  quest.E300000000000011.title: "Montagem Molecular"
- quest.E300000000000011.quest_desc: ["Fabrique uma Molecular Assembler para iniciar a automação de receitas."]
+ quest.E300000000000011.quest_desc: ["Com as ramificações de rede e de padrões prontas, use o Montador Molecular como ponto de partida para receitas automatizadas."]
  quest.E300000000000012.title: "Singularidade de Dados"
- quest.E300000000000012.quest_desc: ["Produza uma Singularidade do AE2 e conclua esta etapa da progressão."]
+ quest.E300000000000012.quest_desc: ["Produza uma Singularidade do AE2 para marcar o domínio de uma rede capaz de sustentar automações avançadas."]
+ quest.E300000000000018.title: "Mais espaço na rede"
+ quest.E300000000000018.quest_desc: ["Como desafio opcional, amplie a capacidade de armazenamento da rede com uma célula de nível superior."]
+ quest.E300000000000019.title: "Acesso sem fio"
+ quest.E300000000000019.quest_desc: ["Monte um ponto de acesso e um terminal sem fio para consultar a rede à distância."]
+ quest.E30000000000001A.title: "Sinal e capacidade"
+ quest.E30000000000001A.quest_desc: ["Como desafio opcional, melhore a leitura e o transporte de canais com componentes de rede mais robustos."]
  task.E300000000000110.title: "Tenha um Controlador ME."
- task.E300000000000111.title: "Tenha uma Molecular Assembler."
+ task.E300000000000113.title: "Tenha um Processador Lógico."
+ task.E300000000000114.title: "Tenha um Processador de Cálculo."
+ task.E300000000000115.title: "Tenha dois Cristais de Fluix."
+ task.E300000000000116.title: "Tenha uma Célula de Energia."
+ task.E300000000000117.title: "Tenha quatro Padrões em Branco."
+ task.E300000000000118.title: "Tenha um Provedor de Padrões."
+ task.E300000000000119.title: "Tenha oito Cabos de Vidro de Fluix."
+ task.E30000000000011A.title: "Tenha quatro Cabos Cobertos de Fluix."
+ task.E30000000000011B.title: "Tenha um Terminal ME."
+ task.E30000000000011C.title: "Tenha uma Célula de Armazenamento de Itens de 1k."
+ task.E300000000000111.title: "Tenha um Montador Molecular."
  task.E300000000000112.title: "Tenha uma Singularidade do AE2."
+ task.E30000000000011D.title: "Tenha uma Célula de Armazenamento de Itens de 4k."
+ task.E30000000000011E.title: "Tenha um Terminal Sem Fio."
+ task.E30000000000011F.title: "Tenha um Ponto de Acesso Sem Fio."
+ task.E300000000000120.title: "Tenha oito Cabos Densos Inteligentes de Fluix."
+ task.E300000000000121.title: "Tenha um Monitor ME."
+ quest.A310000000000010.title: "Liga para a computação quântica"
+ quest.A310000000000010.quest_desc: ["Combine a liga quântica aos processadores que iniciam a próxima camada de computação do AE2."]
+ quest.A310000000000011.title: "Núcleo e memória quântica"
+ quest.A310000000000011.quest_desc: ["Reúna o núcleo quântico e o componente de armazenamento para montar a base de uma unidade de computação avançada."]
+ quest.A310000000000012.title: "Criação em escala quântica"
+ quest.A310000000000012.quest_desc: ["Construa um criador quântico e seu terminal para delegar receitas à infraestrutura de criação."]
+ quest.A310000000000013.title: "Automação com padrões avançados"
+ quest.A310000000000013.quest_desc: ["Instale um provedor de padrões avançado e codifique receitas com o codificador do mod."]
+ quest.A310000000000014.title: "Criação quântica sem fio"
+ quest.A310000000000014.quest_desc: ["Como complemento opcional, conecte um terminal sem fio à criação e acompanhe o fluxo de produção."]
+ task.A310000000000110.title: "Tenha duas Ligas Quânticas."
+ task.A310000000000111.title: "Tenha um Processador Quântico."
+ task.A310000000000112.title: "Tenha um Núcleo Quântico."
+ task.A310000000000113.title: "Tenha um Componente de Armazenamento Quântico."
+ task.A310000000000114.title: "Tenha um Criador Quântico."
+ task.A310000000000115.title: "Tenha um Terminal do Criador Quântico."
+ task.A310000000000116.title: "Tenha um Provedor de Padrões Avançado."
+ task.A310000000000117.title: "Tenha um Codificador de Padrões Avançado."
+ task.A310000000000118.title: "Tenha um Terminal Sem Fio do Criador Quântico."
+ task.A310000000000119.title: "Tenha um Monitor de Vazão da Rede."
+ quest.A320000000000010.title: "Cristais para o fluxo"
+ quest.A320000000000010.quest_desc: ["Use cristais de redstone e uma versão carregada para iniciar a cadeia de energia do Applied Flux."]
+ quest.A320000000000011.title: "Processamento de energia"
+ quest.A320000000000011.quest_desc: ["Fabrique o circuito impresso e o processador que habilitam componentes energéticos dedicados."]
+ quest.A320000000000012.title: "Armazenamento FE na rede ME"
+ quest.A320000000000012.quest_desc: ["Monte a carcaça e uma célula FE de entrada para guardar energia em formato compatível com a rede."]
+ quest.A320000000000013.title: "Expansão e integração energética"
+ quest.A320000000000013.quest_desc: ["Avance a capacidade e configure a transferência de energia com o acessório de fluxo e a placa de indução."]
+ quest.A320000000000014.title: "Energia no inventário"
+ quest.A320000000000014.quest_desc: ["Como complemento opcional, carregue energia fora da infraestrutura fixa com uma célula portátil."]
+ task.A320000000000110.title: "Tenha dois Cristais de Redstone."
+ task.A320000000000111.title: "Tenha um Cristal de Redstone Carregado."
+ task.A320000000000112.title: "Tenha um Processador de Energia Impresso."
+ task.A320000000000113.title: "Tenha um Processador de Energia."
+ task.A320000000000114.title: "Tenha uma Carcaça de Célula FE."
+ task.A320000000000115.title: "Tenha uma Célula FE de 1k."
+ task.A320000000000116.title: "Tenha uma Célula FE de 16k."
+ task.A320000000000117.title: "Tenha um Acessório de Fluxo."
+ task.A320000000000118.title: "Tenha uma Placa de Indução."
+ task.A320000000000119.title: "Tenha uma Célula FE Portátil de 4k."
 
  chapter_group.71E988C2D8F7E2AC.title: "TECNOLOGIA"
  chapter_group.BA4774ABEF2D3DD0.title: "PROJETO FINAL"
