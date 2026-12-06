@@ -13,7 +13,7 @@ Branch analisada: `main`.
 - [x] Adicionadas as seis traduções ausentes das tasks de componentes e da Mango Star no capítulo final.
 
 ### Correção adicional
-- [x] A quest de montagem da Mango Star (`7B94EBACD404E256`) agora depende das 35 quests dos dez capítulos de mods atuais, além das cinco quests dos componentes. A quest final da estrela continua dependente da montagem.
+- [x] A quest de montagem da Mango Star (`7B94EBACD404E256`) agora depende das 140 quests dos 27 capítulos de mods atuais, além das cinco quests dos componentes. A quest final da estrela continua dependente da montagem.
 
 ### Capítulo adicionado — PneumaticCraft
 - [x] Criado `ed00000000000001.snbt` com 7 quests encadeadas, liberadas após a Elytra.
@@ -124,7 +124,7 @@ Branch analisada: `main`.
 - 30 capítulos SNBT.
 - 174 quests e 218 tasks nos capítulos atuais: 23 Vanilla, 4 de chefes de Minecraft, 140 nos 27 capítulos de mods e 7 do projeto Mango Star.
 - Nenhum ID de quest ou task duplicado entre os capítulos na auditoria automatizada.
-- Nenhuma dependência de quest quebrada; as 119 dependências da montagem da Mango Star incluem as 114 quests dos capítulos de mods e as cinco quests de componentes.
+- Nenhuma dependência de quest quebrada; as 145 dependências da montagem da Mango Star incluem as 140 quests dos capítulos de mods e as cinco quests de componentes.
 - Seis tasks do capítulo Mango Star estavam sem tradução antes desta correção.
 
 ### Resposta à auditoria Grok — revisão do HEAD d0e3dca
