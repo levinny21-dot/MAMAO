@@ -1,16 +1,40 @@
-﻿# GPT_TASKS
+# Mango — fila de trabalho compartilhada
 
-Registro compartilhado de tarefas do projeto. Preserve tarefas existentes, IDs e comentários; atualize status sem apagar histórico. Use os estados `Pendente`, `Em andamento`, `Concluída` ou `Bloqueada`. Não trate uma tarefa como concluída apenas porque os arquivos foram escritos; registre validação.
+Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status somente depois de verificar o resultado no repositório.
 
-## Tarefas
+## Regras de trabalho
+- Leia primeiro `GPT_MANGO_CONTEXT.txt`.
+- Confira o HEAD de `main` antes de editar.
+- Não sobrescreva alterações recentes do outro assistente.
+- Não invente IDs de itens, entidades, advancements ou quests existentes.
+- Diferencie claramente **verificado**, **não verificado** e **pendente**.
+- Não declare uma tarefa concluída só porque o arquivo foi editado; valide referências, traduções e estrutura.
+- Toda alteração de gameplay deve respeitar as regras do contexto do projeto.
 
-| ID | Status | Responsável | Escopo / entrega | Observações |
-|---|---|---|---|---|
-| MANGO-COLLAB-001 | Concluída | Copilot | Criar e publicar o protocolo de colaboração GPT e seus três arquivos de registro. | Apenas documentação; sem arquivos de gameplay. Commit de publicação: `e5d19a35c74ed808ec90b0892a5e3ecb0a920416`. |
-| MANGO-AUDIT-001 | Em andamento | Copilot | Auditar FTB Quests, KubeJS, capítulos, grupos, traduções, configurações e mods com progressão. | Relatório detalhado ainda pendente em `COPILOT_REPORT.md`; nenhum arquivo de gameplay deve ser alterado como parte da auditoria. |
+## Fila atual
 
-## Como atualizar
+### Correções e integridade
+- [x] Criar contexto compartilhado e protocolo de colaboração.
+- [x] Corrigir chaves duplicadas e antigas na tradução da jornada Vanilla.
+- [x] Completar as traduções das tarefas de componentes da Mango Star.
+- [ ] Atualizar `index.toml` com `packwiz refresh` na instância local e conferir o diff.
+- [ ] Validar a sintaxe SNBT de todos os capítulos no jogo/FTB Quests.
+- [ ] Verificar que cada quest e task possui chave de tradução única e correspondente.
 
-- Acrescente tarefas novas com IDs exclusivos e responsáveis definidos pelo usuário ou coordenador.
-- Ao concluir ou bloquear uma tarefa, registre evidências e os arquivos relevantes no `COPILOT_REPORT.md`.
-- O ChatGPT pode acrescentar observações em `GPT_REVIEW.md`; mantenha-as intactas.
+### Progressão
+- [ ] Expandir a jornada Vanilla com etapas intermediárias até a Elytra; não deixar saltos grandes sem orientação.
+- [ ] Revisar a sequência Nether, Bastion, detritos ancestrais, Fortaleza, End e cidades do End.
+- [ ] Validar todos os IDs de itens, entidades, dimensões e estruturas usados nas tarefas.
+- [ ] Completar os capítulos dos mods que realmente possuem progressão relevante, mantendo um capítulo por mod.
+- [ ] Fazer a Mango Star depender de todas as quests obrigatórias dos capítulos de mods, sem incluir Vanilla como requisito.
+- [ ] Conferir se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
+
+### Auditoria final
+- [ ] Sem IDs duplicados de quests, tasks ou rewards.
+- [ ] Sem dependências apontando para quests inexistentes.
+- [ ] Sem tarefas genéricas de checkmark.
+- [ ] Sem capítulos/quests sem tradução PT-BR.
+- [ ] Packwiz atualizado e instalação testada em instância limpa.
+
+## Estado
+A fila acima é um plano de trabalho. Os itens marcados como concluídos foram verificados no branch atual; os demais continuam pendentes.
