@@ -1,90 +1,80 @@
 # 🥭 MAMAO
 
-Modpack de **Minecraft** focado em aventura, exploração, tecnologia e automação, gerenciado com [packwiz](https://packwiz.infra.link/).
+Modpack de **Minecraft 1.21.1** com foco em tecnologia, indústria, automação e exploração, gerenciado pelo [Packwiz](https://packwiz.infra.link/).
 
-## 🚀 Sobre o Modpack
+A proposta é oferecer uma experiência de progressão tecnológica com liberdade para explorar os mods e construir suas próprias soluções. As missões do **FTB Quests** servem como guia e ajudam a acompanhar a evolução, sem impor bloqueios gerais à jogabilidade.
 
-O **MAMAO** foi criado para oferecer uma experiência completa de Minecraft, reunindo diferentes sistemas, máquinas, exploração, aventura e automação em uma única experiência.
+## ⚙️ Características
 
-A proposta é permitir que o jogador explore os mods e desenvolva sua própria forma de jogar, sem ficar preso a uma única maneira de progredir.
-
----
+- Progressão voltada para tecnologia, máquinas e automação.
+- Exploração e desafios de diferentes mods.
+- Missões organizadas pelo **FTB Quests**, com objetivos e dependências.
+- Receitas e itens personalizados para a progressão da Tech Star.
+- Experiência sandbox: as missões orientam o jogador, mas não obrigam a seguir um único caminho.
 
 ## 📋 Requisitos
 
-| **Item** | **Versão / Recomendação** |
+| Item | Versão / recomendação |
 | --- | --- |
 | Minecraft | **1.21.1** |
-| Mod Loader | **NeoForge** |
+| Mod Loader | **NeoForge 21.1.268** |
 | Java | **21** |
 | Memória alocada | **8 GB ou mais** |
-| Launcher | **Prism Launcher** |
+| Launcher recomendado | **Prism Launcher** |
 
-> 💡 Para uma experiência mais estável, recomenda-se utilizar pelo menos 8 GB de RAM alocada ao Minecraft.
+> A memória necessária pode variar conforme a quantidade de mods ativos e as configurações do jogo.
 
----
+## 🛠️ Instalação
 
-## 🛠️ Como Instalar e Rodar o Modpack
-
-### 🔧 1. Criar a Instância
+### 1. Criar a instância
 
 1. Abra o **Prism Launcher**.
-2. Crie uma nova instância com **Minecraft 1.21.1**.
-3. Instale a versão do **NeoForge** utilizada pelo modpack.
-4. Abra a pasta `minecraft` da instância.
+2. Crie uma nova instância de **Minecraft 1.21.1**.
+3. Instale o **NeoForge 21.1.268** na instância.
+4. Abra as configurações da instância e localize a opção para abrir a pasta do Minecraft.
 
-### 📦 2. Instalar o Packwiz
+### 2. Baixar o Packwiz Installer
 
-Baixe o `packwiz-installer-bootstrap.jar` pela [página oficial de releases](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
+Baixe o arquivo `packwiz-installer-bootstrap.jar` na [página oficial de releases](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
 
-Coloque o arquivo dentro da pasta `minecraft` da instância.
+Coloque o arquivo na pasta do Minecraft da instância criada.
 
-### 🔄 3. Sincronizar o Modpack
+### 3. Configurar a atualização automática
 
-No Prism Launcher:
+No Prism Launcher, abra:
 
 **Editar Instância → Configurações → Comandos Personalizados**
 
-Ative **Substituir configurações globais**.
-
-No campo **Pré-lançamento**, coloque:
+Ative **Substituir configurações globais** e, no campo **Pré-lançamento**, adicione:
 
 ```text
-"$INST_JAVA" -jar "packwiz-installer-bootstrap.jar" https://raw.githubusercontent.com/levinny21-dot/MAMAO/main/pack.toml
+"$INST_JAVA" -jar "packwiz-installer-bootstrap.jar" https://raw.githubusercontent.com/levinny21-dot/Mango/main/pack.toml
 ```
 
-Salve as configurações e inicie o Minecraft.
-
-Na primeira inicialização, o Packwiz irá baixar automaticamente os mods e arquivos necessários.
-
-Nas próximas inicializações, somente os arquivos que forem alterados serão atualizados.
-
----
+Salve as configurações e inicie a instância. Na primeira execução, o Packwiz fará o download dos mods e dos arquivos necessários.
 
 ## 🔄 Atualizações
 
-O modpack é atualizado através do **Packwiz**.
+Depois de configurar o instalador, basta iniciar o jogo pelo Prism Launcher. O Packwiz verifica o manifesto do modpack e baixa os arquivos adicionados ou modificados.
 
-Quando uma nova versão for disponibilizada, basta iniciar o Minecraft normalmente pelo launcher configurado.
+## 🧭 Missões e progressão
 
-O Packwiz verificará automaticamente o repositório e baixará os arquivos que foram adicionados ou modificados.
-
----
+O **FTB Quests** reúne os capítulos de tecnologia e os demais desafios. As missões possuem objetivos e dependências para apresentar uma sequência recomendada, mas a proposta do modpack continua sendo sandbox: elas funcionam como orientação e não como um bloqueio geral dos conteúdos.
 
 ## 🐛 Problemas
 
-Caso encontre algum erro, incompatibilidade ou problema durante o uso do modpack, abra uma **Issue** no repositório do projeto.
+Se encontrar erros, incompatibilidades ou dificuldades para instalar ou iniciar o modpack, abra uma [Issue no GitHub](https://github.com/levinny21-dot/Mango/issues), informando:
 
----
+- O que você estava fazendo quando o erro aconteceu.
+- A mensagem de erro, se houver.
+- O arquivo `latest.log` ou o relatório de crash, quando disponível.
 
 ## 📌 Status
 
 **Em desenvolvimento.**
 
-O modpack pode receber novos mods, configurações, correções e melhorias ao longo do desenvolvimento.
+O conteúdo, as missões e as configurações podem receber atualizações e correções durante o desenvolvimento.
 
 ---
 
-## 🥭 MAMAO
-
-Um modpack feito para explorar, construir, automatizar e se aventurar.
+**MAMAO** — tecnologia, automação e liberdade para construir do seu jeito.
