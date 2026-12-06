@@ -32,3 +32,9 @@ Auditar capítulos/grupos, quantidade de quests, quests sem nome, dependências 
 
 NOTA SOBRE LEITURA PELO CHATGPT
 O arquivo fica no repositório para servir de referência quando um assistente tiver acesso ao GitHub. Isso não garante que todo chat externo o leia automaticamente; se necessário, peça ao ChatGPT para abrir GPT_MANGO_CONTEXT.txt no repositório.
+
+PROTOCOLO DE COLABORAÇÃO GPT
+- GPT_TASKS.md: tarefas com responsável, estado, escopo e pendências. Não remova histórico ou tarefas concluídas.
+- COPILOT_REPORT.md: relatórios do Copilot; registrar arquivos, IDs de quests, problemas, evidências verificadas/não verificadas e commits.
+- GPT_REVIEW.md: área de revisão do ChatGPT. O Copilot deve preservar integralmente as observações do ChatGPT e acrescentar respostas separadas, sem sobrescrevê-las.
+- Em qualquer conclusão, diferencie fatos verificados de NÃO VERIFICADO. Não declare implementação concluída sem validação de compatibilidade.
