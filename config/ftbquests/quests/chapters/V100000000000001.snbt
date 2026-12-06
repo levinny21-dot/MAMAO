@@ -1,0 +1,26 @@
+{
+ default_hide_dependency_lines: false
+ default_quest_shape: "circle"
+ filename: "V100000000000001"
+ group: "C1A7D3E9B52F6408"
+ icon: { id: "minecraft:iron_pickaxe" }
+ id: "V100000000000001"
+ images: [ ]
+ order_index: 0
+ quest_links: [ ]
+ quests: [
+  { can_repeat: false id: "V100000000000010" optional: false tasks: [{ id: "V100000000000110" type: "item" item: { id: "minecraft:oak_log" count: 1 } consume_items: false }] x: 0.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000010"] dependency_requirement: "all_completed" id: "V100000000000011" optional: false tasks: [{ id: "V100000000000111" type: "item" item: { id: "minecraft:crafting_table" count: 1 } consume_items: false }] x: 3.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000011"] dependency_requirement: "all_completed" id: "V100000000000012" optional: false tasks: [{ id: "V100000000000112" type: "item" item: { id: "minecraft:wooden_pickaxe" count: 1 } consume_items: false }] x: 6.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000012"] dependency_requirement: "all_completed" id: "V100000000000013" optional: false tasks: [{ id: "V100000000000113" type: "item" item: { id: "minecraft:stone_pickaxe" count: 1 } consume_items: false }] x: 9.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000013"] dependency_requirement: "all_completed" id: "V100000000000014" optional: false tasks: [{ id: "V100000000000114" type: "item" item: { id: "minecraft:iron_ingot" count: 1 } consume_items: false }] x: 12.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000014"] dependency_requirement: "all_completed" id: "V100000000000015" optional: false tasks: [{ id: "V100000000000115" type: "item" item: { id: "minecraft:shield" count: 1 } consume_items: false }] x: 15.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000015"] dependency_requirement: "all_completed" id: "V100000000000016" optional: false tasks: [{ id: "V100000000000116" type: "item" item: { id: "minecraft:diamond" count: 1 } consume_items: false }] x: 18.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000016"] dependency_requirement: "all_completed" id: "V100000000000017" optional: false tasks: [{ id: "V100000000000117" type: "item" item: { id: "minecraft:obsidian" count: 10 } consume_items: false }] x: 21.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000017"] dependency_requirement: "all_completed" id: "V100000000000018" optional: false tasks: [{ id: "V100000000000118" type: "item" item: { id: "minecraft:flint_and_steel" count: 1 } consume_items: false }] x: 24.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000018"] dependency_requirement: "all_completed" id: "V100000000000019" optional: false tasks: [{ id: "V100000000000119" type: "item" item: { id: "minecraft:blaze_rod" count: 1 } consume_items: false }] x: 27.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V100000000000019"] dependency_requirement: "all_completed" id: "V10000000000001A" optional: false tasks: [{ id: "V10000000000011A" type: "item" item: { id: "minecraft:ender_pearl" count: 1 } consume_items: false }] x: 30.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V10000000000001A"] dependency_requirement: "all_completed" id: "V10000000000001B" optional: false tasks: [{ id: "V10000000000011B" type: "item" item: { id: "minecraft:ender_eye" count: 1 } consume_items: false }] x: 33.0d y: 0.0d }
+  { can_repeat: false dependencies: ["V10000000000001B"] dependency_requirement: "all_completed" id: "V10000000000001C" optional: false tasks: [{ id: "V10000000000011C" type: "item" item: { id: "minecraft:elytra" count: 1 } consume_items: false }] x: 36.0d y: 0.0d }
+ ]
+}
