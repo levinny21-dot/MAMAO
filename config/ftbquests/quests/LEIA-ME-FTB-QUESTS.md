@@ -24,6 +24,7 @@ Capítulos atualmente reconstruídos:
 - Ad Astra
 - Refined Storage
 - Modern Industrialization
+- PneumaticCraft: Repressurized
 - Mango Star (projeto final; exige os cinco componentes e a conclusão das 35 quests dos capítulos de mods)
 
 ## Conquistas e segredos

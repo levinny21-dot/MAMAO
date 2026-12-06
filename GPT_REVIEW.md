@@ -15,6 +15,12 @@ Branch analisada: `main`.
 ### Correção adicional
 - [x] A quest de montagem da Mango Star (`7B94EBACD404E256`) agora depende das 35 quests dos dez capítulos de mods atuais, além das cinco quests dos componentes. A quest final da estrela continua dependente da montagem.
 
+### Capítulo adicionado — PneumaticCraft
+- [x] Criado `ed00000000000001.snbt` com 7 quests encadeadas, liberadas após a Elytra.
+- [x] IDs dos itens e blocos confirmados no registro de código-fonte da branch `1.21` do projeto oficial TeamPneumatic; namespace `pneumaticcraft` confirmado em `Names.MOD_ID`.
+- [ ] Ainda falta validar o carregamento no FTB Quests dentro do Minecraft e confirmar que a versão exata do JAR empacotado corresponde ao código consultado.
+- [ ] O novo capítulo ainda não está listado em `index.toml`; executar `packwiz refresh` na instância local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD auditado, 9 entradas apontam para capítulos inexistentes e 11 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
