@@ -86,6 +86,13 @@ Branch analisada: `main`.
 - [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `mob_grinding_utils-1.1.10+mc1.21.1.jar`.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Bigger Reactors Revived
+- [x] Criado `fb00000000000001.snbt` com 7 quests encadeadas.
+- [x] Namespace `biggerreactors` e IDs de urânio, reator, turbina, reprocessador e trocador de calor conferidos nos modelos e registros de recursos da branch `1.21.1` do projeto Modern-Mods.
+- [x] Mango Star agora exige também as 7 quests de Bigger Reactors Revived; total de 121 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `Bigger Reactors Revived-1.21.1-1.0.2-NeoForge.jar`.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 24 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.

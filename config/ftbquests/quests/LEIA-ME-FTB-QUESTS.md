@@ -37,6 +37,7 @@ Capítulos atualmente reconstruídos:
 - Electrodynamics
 - Modular Routers
 - Mob Grinding Utils
+- Bigger Reactors Revived
 - Mango Star (projeto final; exige os cinco componentes e a conclusão das 35 quests dos capítulos de mods)
 
 ## Conquistas e segredos
