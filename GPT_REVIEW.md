@@ -107,6 +107,13 @@ Branch analisada: `main`.
 - [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato da versão instalada.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Integrated Tunnels
+- [x] Criado `fe00000000000001.snbt` com 6 quests encadeadas.
+- [x] Namespace `integratedtunnels` e IDs de interfaces, importadores, exportadores e simulador conferidos nos modelos de itens e estados de bloco da branch `master-1.21` do projeto CyclopsMC.
+- [x] Mango Star agora exige também as 6 quests de Integrated Tunnels; total de 140 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato da versão instalada.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 27 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
