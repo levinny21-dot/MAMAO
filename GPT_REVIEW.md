@@ -65,6 +65,13 @@ Branch analisada: `main`.
 - [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `nuclearscience-1.21.1-0.9.4.jar`.
 - [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
 
+### Capítulo adicionado — Electrodynamics
+- [x] Criado `f800000000000001.snbt` com 7 quests encadeadas.
+- [x] Namespace `electrodynamics` e IDs de Coal Coke, Compressor, Battery, Multimeter, Chemical Reactor, Electric Drill e Jetpack confirmados nas classes `ElectrodynamicsItems` e `ElectrodynamicsBlocks` da branch `1.21.1`.
+- [x] Mango Star agora exige também as 7 quests de Electrodynamics; total de 101 quests dos capítulos de mods e cinco quests de componentes.
+- [ ] Testar o capítulo no jogo e confirmar os IDs contra o JAR exato `electrodynamics-1.21.1-1.1.1.jar`.
+- [ ] O capítulo ainda precisa entrar em `index.toml` via `packwiz refresh` local.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD atual, 9 entradas apontam para capítulos inexistentes e 21 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff; esta correção ainda é necessária para sincronizar as quests pelo Packwiz.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
