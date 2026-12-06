@@ -129,4 +129,11 @@
  task.V10000000000012C.title: "Tenha duas carapaças de shulker."
  task.V10000000000012D.title: "Tenha uma Elytra."
 
+ quest.V100000000000030.title: "Visita ao Bafomé"
+ quest.V100000000000030.quest_desc: ["Você atravessou o portal e chegou ao Nether. Bem-vindo ao lar do Bafomé!"]
+ task.V100000000000130.title: "Entre na dimensão do Nether."
+ quest.V100000000000031.title: "Minhas mãos doem"
+ quest.V100000000000031.quest_desc: ["Quebrar madeira com as próprias mãos não é exatamente confortável. Quebre qualquer tronco ou madeira natural sem segurar ferramenta."]
+ task.V100000000000131.title: "Quebre um bloco de madeira com a mão vazia."
+
 }

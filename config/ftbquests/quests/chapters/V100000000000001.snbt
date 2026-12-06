@@ -37,5 +37,8 @@
     { id: "V100000000000125" item: { count: 1 id: "minecraft:wooden_hoe" } type: "item" }
   ] x: 4.0d y: 4.0d }
   { can_repeat: false id: "V100000000000022" optional: true tasks: [{ id: "V100000000000126" item: { count: 1 id: "minecraft:netherite_hoe" } type: "item" }] x: 8.0d y: 4.0d }
+
+  { can_repeat: false id: "V100000000000030" optional: true tasks: [{ id: "V100000000000130" type: "dimension" dimension: "minecraft:the_nether" }] x: 0.0d y: 8.0d }
+  { can_repeat: false id: "V100000000000031" optional: true tasks: [{ id: "V100000000000131" type: "advancement" advancement: "mango:minhas_maos_doem" }] x: 4.0d y: 8.0d }
  ]
 }
