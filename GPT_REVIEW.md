@@ -246,3 +246,30 @@ Nova leitura de `kubejs/server_scripts/mamao_progression.js` e `config/ftbquests
 - **NÃO VERIFICADO:** o comportamento real de consumo, recompensas e carregamento das receitas dentro do Minecraft.
 
 **Orientação ao Copilot:** não tratar o uso de `consume_items: false` como defeito: ele preserva os componentes para a receita final. A única pergunta de design em aberto é a função dos cinco blueprints auxiliares. Nenhuma alteração de gameplay foi feita nesta revisão.
+
+
+### Retificação da revisão de preparação — árvore `main` em `75c6c5ddef354d06a2a81382f2d742f545c87353` (2026-12-06)
+
+**Escopo desta retificação:** reexaminar os pontos de manifesto e documentação que foram descritos como bloqueios na seção anterior. O histórico acima foi preservado; os apontamentos antigos devem ser lidos como observações de um snapshot anterior, não como estado atual da árvore.
+
+**SHA exato da árvore analisada:** `75c6c5ddef354d06a2a81382f2d742f545c87353` (`main`).
+
+#### Correções de estado — verificadas no HEAD indicado
+
+- **VERIFICADO:** `index.toml` contém 30 entradas de capítulos SNBT em `config/ftbquests/quests/chapters/`. A lista de caminhos do índice corresponde aos 30 capítulos registrados na árvore atual. Portanto, a observação anterior de 11 entradas, 9 obsoletas e 28 ausentes está **SUPERADA** e não descreve este HEAD.
+- **VERIFICADO:** `pack.toml` declara `name = "Mango"`; a observação anterior de `MAMAO` está **SUPERADA**.
+- **VERIFICADO:** `config/ftbquests/quests/LEIA-ME-FTB-QUESTS.md` informa 140 quests em 27 capítulos de mods; os números antigos de 35 quests/10 capítulos estão **SUPERADOS**.
+- **VERIFICADO:** o README usa o endereço do installer `https://raw.githubusercontent.com/levinny21-dot/MANGO/main/pack.toml`; a observação anterior sobre URL desalinhada está **SUPERADA**.
+- **VERIFICADO:** o relatório de integração registra que `packwiz refresh` foi executado, `packwiz list` passou, os 359 hashes das entradas conferem e o hash do `index.toml` em `pack.toml` confere. Isso valida a sincronização estática/documental reportada; não prova carregamento no Minecraft.
+
+#### Pendências que permanecem
+
+- **PENDENTE/BLOQUEANTE PARA DECLARAR TESTADO:** executar uma instalação limpa e abrir o modpack no Minecraft 1.21.1 / NeoForge 21.1.268, validando o carregamento dos capítulos FTB Quests, SNBT, receitas KubeJS, dependências e recompensas. Não há evidência de teste real no jogo neste HEAD.
+- **NÃO VERIFICADO:** confirmar IDs externos de itens e blocos contra os JARs exatos baixados pelo Packwiz. Conferência em código-fonte upstream ou nomes em arquivos `.pw.toml` não substitui inspeção dos JARs/registries da instância.
+- **PENDENTE — acabamento visual:** os itens personalizados da Mango Star ainda usam texturas provisórias de itens Vanilla. Isso é uma pendência de apresentação, não evidência de falha funcional. Não alterar IDs nem receitas para tratar essa pendência.
+- **PENDENTE — decisão de design:** os cinco blueprints auxiliares (`stellar_reactor_core_blueprint`, `quantum_singularity_blueprint`, `autonomous_matrix_blueprint`, `void_fragment_blueprint` e `dead_star_blueprint`) são entregues como recompensas, mas não participam das receitas dos componentes nem da receita final. O blueprint final `tech_star_blueprint`, por outro lado, é ingrediente da receita final. A função pretendida dos cinco blueprints auxiliares ainda precisa ser confirmada pelo usuário. **Não alterar receitas, quests ou consumo desses itens sem autorização explícita.**
+
+#### Conclusão retificada
+
+A integração à `main`, a sincronização do Packwiz e os ajustes de nome/documentação estão **VERIFICADOS** no histórico e nos arquivos consultados em `75c6c5d`. As antigas pendências sobre índice dessincronizado, nome `MAMAO`, contagem 35/10 e URL do README estão encerradas para esta árvore. A candidata, contudo, **não está declarada testada no Minecraft**: validação em jogo e confirmação de IDs contra os JARs exatos continuam pendentes. As texturas provisórias e a intenção dos cinco blueprints auxiliares ficam registradas como pendências separadas, sem mudanças de gameplay.
+
