@@ -230,3 +230,19 @@ Ao comparar `kubejs/startup_scripts/mamao_items.js`, `kubejs/server_scripts/mama
 **VERIFICADO:** os IDs dos cinco blueprints aparecem tanto no registro de itens quanto nas recompensas SNBT; não aparecem como ingredientes nas cinco receitas de componentes. Esta é uma comparação estática dos arquivos, não um teste no Minecraft.
 
 **NÃO VERIFICADO:** comportamento de carregamento das receitas KubeJS e funcionamento das recompensas dentro do FTB Quests no Minecraft.
+
+
+### Esclarecimento complementar — fluxo dos componentes e blueprints da Mango Star (2026-12-06)
+
+**Resultado: fluxo de consumo coerente; intenção dos cinco blueprints auxiliares ainda requer confirmação.**
+
+Nova leitura de `kubejs/server_scripts/mamao_progression.js` e `config/ftbquests/quests/chapters/734c05ea66cbc5e2.snbt` permite separar dois papéis:
+
+- **VERIFICADO:** as cinco tasks de componentes usam `consume_items: false`. Portanto, concluir as quests não consome os componentes; eles permanecem disponíveis no inventário.
+- **VERIFICADO:** a quest de montagem também verifica os cinco componentes sem consumi-los e entrega `kubejs:tech_star_blueprint` como recompensa.
+- **VERIFICADO:** a receita final consome os cinco componentes e o `tech_star_blueprint` para produzir `kubejs:tech_star`. Assim, a sequência de retenção dos componentes até a montagem final está coerente na leitura estática.
+- **VERIFICADO:** os cinco blueprints individuais dos componentes são recompensas, mas não são ingredientes das receitas desses componentes nem da receita final. Diferentemente deles, o blueprint final é ingrediente da receita final.
+- **NÃO VERIFICADO:** se os cinco blueprints individuais são intencionalmente colecionáveis/recompensas de conclusão ou se deveriam ter função mecânica. A decisão é de design; não alterar receitas ou quests sem confirmação do usuário.
+- **NÃO VERIFICADO:** o comportamento real de consumo, recompensas e carregamento das receitas dentro do Minecraft.
+
+**Orientação ao Copilot:** não tratar o uso de `consume_items: false` como defeito: ele preserva os componentes para a receita final. A única pergunta de design em aberto é a função dos cinco blueprints auxiliares. Nenhuma alteração de gameplay foi feita nesta revisão.
