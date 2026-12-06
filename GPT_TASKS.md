@@ -51,6 +51,18 @@ Este arquivo é a fila comum entre ChatGPT, GitHub Copilot e Grok. Atualize o st
 - [x] Fazer a Mango Star depender das 140 quests dos 27 capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
 - [ ] Conferir em jogo se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
 
+### Mods restantes para avaliar depois de sincronizar o Packwiz
+- [ ] Pipez — capítulo ainda não publicado; não adicionar ao índice manualmente.
+- [ ] RFTools Control — verificar progressão própria; não confundir com RFTools Base (biblioteca).
+- [ ] Integrated Crafting — avaliar capítulo próprio, separado de Integrated Dynamics e Integrated Tunnels.
+- [ ] Advanced Peripherals — verificar tarefas de automação/computação e IDs.
+- [ ] Flux Networks — verificar progressão própria e IDs.
+- [ ] Iron Furnaces — verificar se há progressão suficiente e localizar fonte/IDs da versão instalada.
+- [ ] Super Factory Manager — avaliar capítulo próprio de automação.
+- [ ] Applied Flux e Applied Pneumatics — avaliar capítulos próprios como addons, sem misturar com AE2 ou PneumaticCraft.
+- [ ] GeOre e GeOre Additions — avaliar se oferecem tarefas verificáveis relevantes ou apenas geração de minérios.
+- [ ] Revisar os demais mods de conteúdo do inventário de 313 arquivos; bibliotecas, correções e addons puramente de compatibilidade não precisam de capítulo.
+
 ### Auditoria final
 - [ ] Sem IDs duplicados de quests, tasks ou rewards.
 - [ ] Sem dependências apontando para quests inexistentes.
