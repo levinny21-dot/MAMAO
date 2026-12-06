@@ -21,6 +21,12 @@ Branch analisada: `main`.
 - [ ] Ainda falta validar o carregamento no FTB Quests dentro do Minecraft e confirmar que a versão exata do JAR empacotado corresponde ao código consultado.
 - [ ] O novo capítulo ainda não está listado em `index.toml`; executar `packwiz refresh` na instância local.
 
+### Capítulo adicionado — Ender IO
+- [x] Criado `ee00000000000001.snbt` com 7 quests encadeadas após a Elytra.
+- [x] IDs dos itens/blocos conferidos no código-fonte da branch `1.21.1` do projeto oficial Team-EnderIO; namespace `enderio` confirmado na API do mod.
+- [ ] Validar o carregamento no FTB Quests e confirmar os IDs contra o JAR exato `enderio-8.2.14-beta.jar` da instância.
+- [ ] Novo capítulo ainda não consta em `index.toml`; executar `packwiz refresh` localmente.
+
 ### Problemas ainda abertos
 - `index.toml`: no HEAD auditado, 9 entradas apontam para capítulos inexistentes e 11 capítulos atuais não estão indexados. Executar `packwiz refresh` na pasta local do pack e revisar o diff.
 - Jornada Vanilla: a estrutura tem 22 quests, mas há saltos de progressão que merecem expansão e teste.
