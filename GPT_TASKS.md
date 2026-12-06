@@ -38,6 +38,7 @@ Este arquivo é a fila comum entre ChatGPT e GitHub Copilot. Atualize o status s
 - [x] Criar capítulo de Modular Routers com 6 quests de roteamento, módulos e upgrades.
 - [x] Criar capítulo de Mob Grinding Utils com 7 quests de farms, experiência e geração de criaturas.
 - [x] Criar capítulo de Bigger Reactors Revived com 7 quests de reator, turbina e trocador de calor.
+- [x] Criar capítulo de Sophisticated Storage com 7 quests de armazenamento, upgrades e integração.
 - [x] Fazer a Mango Star depender das 35 quests dos dez capítulos de mods atuais, além dos cinco componentes, sem incluir Vanilla como requisito.
 - [ ] Conferir em jogo se dependências entre capítulos funcionam no FTB Quests 1.21.1 / NeoForge.
 
